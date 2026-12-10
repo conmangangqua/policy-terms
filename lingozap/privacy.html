@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0ea5e9">
+    <meta name="description" content="Privacy Policy for Lingozap — how we collect, use, and protect your data.">
+    <title>Privacy Policy — Lingozap</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --bg-elev: #f8fafc;
+            --bg-card: #ffffff;
+            --border: #e2e8f0;
+            --text: #0f172a;
+            --text-muted: #475569;
+            --text-soft: #64748b;
+            --accent: #0ea5e9;
+            --accent-hover: #0284c7;
+            --accent-soft: #e0f2fe;
+            --radius: 14px;
+            --radius-sm: 8px;
+            --shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px -8px rgba(15,23,42,.08);
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0b1220;
+                --bg-elev: #111a2e;
+                --bg-card: #131d36;
+                --border: #1f2a44;
+                --text: #e2e8f0;
+                --text-muted: #94a3b8;
+                --text-soft: #64748b;
+                --accent: #38bdf8;
+                --accent-hover: #7dd3fc;
+                --accent-soft: #0c2540;
+                --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -8px rgba(0,0,0,.5);
+            }
+        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: color .2s ease, border-color .2s ease;
+        }
+        a:hover { color: var(--accent-hover); border-bottom-color: var(--accent-hover); }
+        a:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+        header.site {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: saturate(180%) blur(14px);
+            -webkit-backdrop-filter: saturate(180%) blur(14px);
+            background: color-mix(in srgb, var(--bg) 80%, transparent);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 14px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 15px;
+            color: var(--text);
+            border-bottom: none;
+        }
+        .brand .dot {
+            width: 28px; height: 28px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--accent), #6366f1);
+            display: grid; place-items: center;
+            color: #fff; font-size: 14px;
+            box-shadow: 0 4px 12px -4px var(--accent);
+        }
+        .nav-meta {
+            font-size: 13px;
+            color: var(--text-soft);
+            display: flex; gap: 14px;
+        }
+        main.shell {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+        @media (min-width: 960px) {
+            main.shell { grid-template-columns: 240px 1fr; }
+        }
+        aside.toc {
+            position: sticky;
+            top: 84px;
+            align-self: start;
+            max-height: calc(100vh - 100px);
+            overflow-y: auto;
+            font-size: 13.5px;
+            display: none;
+        }
+        @media (min-width: 960px) { aside.toc { display: block; } }
+        aside.toc strong {
+            display: block;
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            font-size: 11px;
+            color: var(--text-soft);
+            margin-bottom: 10px;
+        }
+        aside.toc ol {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        aside.toc a {
+            display: block;
+            padding: 6px 10px;
+            border-radius: var(--radius-sm);
+            color: var(--text-muted);
+            border-bottom: none;
+            line-height: 1.4;
+        }
+        aside.toc a:hover {
+            background: var(--bg-elev);
+            color: var(--text);
+        }
+        article {
+            max-width: 72ch;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 40px 36px;
+            box-shadow: var(--shadow);
+        }
+        @media (max-width: 600px) { article { padding: 28px 20px; } }
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 11px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+            border-radius: 999px;
+            margin-bottom: 14px;
+        }
+        h1 {
+            font-size: clamp(28px, 4vw, 36px);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin: 0 0 12px;
+            line-height: 1.2;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin: 38px 0 12px;
+            padding-top: 12px;
+            border-top: 1px solid var(--border);
+            scroll-margin-top: 88px;
+        }
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text);
+            margin: 22px 0 8px;
+        }
+        p { margin: 0 0 14px; color: var(--text-muted); }
+        article p strong, article li strong { color: var(--text); font-weight: 600; }
+        ul {
+            margin: 0 0 14px;
+            padding-left: 22px;
+            color: var(--text-muted);
+        }
+        ul li { margin-bottom: 6px; }
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 18px;
+            font-size: 13.5px;
+            color: var(--text-soft);
+            padding: 12px 16px;
+            background: var(--bg-elev);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            margin-bottom: 28px;
+        }
+        .meta span strong { color: var(--text); font-weight: 600; }
+        .footer-block {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            font-size: 13.5px;
+            color: var(--text-soft);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0 0 20px;
+            font-size: 14px;
+        }
+        thead th {
+            text-align: left;
+            font-weight: 600;
+            color: var(--text);
+            background: var(--bg-elev);
+            padding: 10px 12px;
+            border-bottom: 1px solid var(--border);
+        }
+        tbody td {
+            padding: 10px 12px;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-muted);
+            vertical-align: top;
+        }
+        tbody tr:last-child td { border-bottom: none; }
+        .table-wrap {
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            overflow-x: auto;
+            margin-bottom: 20px;
+        }
+        .table-wrap table { margin: 0; }
+        .callout {
+            background: var(--bg-elev);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: var(--radius-sm);
+            padding: 12px 16px;
+            margin: 0 0 16px;
+            color: var(--text-muted);
+        }
+        .callout strong { color: var(--text); }
+        @media print {
+            header.site, aside.toc { display: none; }
+            main.shell { display: block; padding: 0; }
+            article { box-shadow: none; border: none; padding: 0; max-width: 100%; }
+            h2 { page-break-after: avoid; }
+            a { color: var(--text); }
+        }
+    </style>
+</head>
+<body>
+
+<header class="site">
+    <div class="nav">
+        <a href="#top" class="brand"><span class="dot">P</span>Lingozap</a>
+        <div class="nav-meta">
+            <span>Privacy Policy</span>
+            <span>·</span>
+            <span>December 10, 2026</span>
+        </div>
+    </div>
+</header>
+
+<main class="shell" id="top">
+
+    <aside class="toc" aria-label="Table of contents">
+        <strong>On this page</strong>
+        <ol>
+            <li><a href="#information-we-collect">1. Information we collect</a></li>
+            <li><a href="#how-we-use-information">2. How we use information</a></li>
+            <li><a href="#sharing-and-processors">3. Sharing and processors</a></li>
+            <li><a href="#retention">4. Retention</a></li>
+            <li><a href="#your-rights">5. Your rights</a></li>
+            <li><a href="#children">6. Children</a></li>
+            <li><a href="#security">7. Security</a></li>
+            <li><a href="#international-transfers">8. International transfers</a></li>
+            <li><a href="#changes">9. Changes</a></li>
+            <li><a href="#contact">10. Contact</a></li>
+        </ol>
+    </aside>
+
+    <article>
+        <span class="eyebrow">Legal · Privacy</span>
+        <h1>Privacy Policy</h1>
+
+        <div class="meta">
+            <span><strong>App:</strong> Lingozap</span>
+            <span><strong>Effective:</strong> December 10, 2026</span>
+            <span><strong>Last Updated:</strong> December 10, 2026</span>
+        </div>
+
+        <p>Lingozap ("the App", "we", "us") is published by <strong>Tranquil Mind Technology JSC</strong>. This policy explains what data the App handles, why, and the choices you have. Contact: contact@tranquilmind.co</p>
+        <h2 id="information-we-collect">1. Information we collect</h2>
+        <p><strong>Information you provide</strong></p>
+        <ul><li><strong>Messages and practice text</strong> you type or speak (via speech-to-text) in the AI tutor, role-play, and job-interview practice, and an optional CV text you paste. These are sent to our AI service (the <code>english-ai</code> Worker, hosted on Cloudflare Workers AI) to generate tutor replies, interview questions and answer grading.</li><li><strong>Your native language and English level</strong>, sent together with each request so replies fit you.</li><li><strong>Voice input:</strong> when you tap the microphone, speech is converted to text by the speech recognition service of your device (Android <code>speech_to_text</code>). We do not store audio recordings; only the resulting text is used.</li></ul>
+        <p><strong>Information collected automatically</strong></p>
+        <ul><li><strong>A random device identifier</strong> (generated by the App and stored locally, key <code>english_ai_device_id</code>) sent to our AI service so it can apply per-device usage limits.</li><li><strong>Reports</strong> you submit about inappropriate AI output (kind, reason and the result text).</li><li><strong>Diagnostics and usage analytics</strong> via Firebase Analytics and Firebase Crashlytics (crash logs, device and app-version information), and <strong>Firebase Remote Config</strong> for app configuration.</li></ul>
+        <p><strong>Stored only on your device</strong></p>
+        <ul><li>Learning progress, spaced-repetition data, mistakes, weak words, role-play history, reminder settings and preferences (SharedPreferences / Hive). This data is not uploaded by the App.</li></ul>
+        <p><strong>Permissions the App declares (Android):</strong> <code>INTERNET</code>, <code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>RECORD_AUDIO</code>, <code>SCHEDULE_EXACT_ALARM</code></p>
+        <ul><li><code>INTERNET</code> — connect to the AI tutor service, Firebase services and app update checks.</li><li><code>POST_NOTIFICATIONS</code> — show your daily study reminders; you can decline or turn this off in system settings.</li><li><code>RECEIVE_BOOT_COMPLETED</code> — re-schedule your daily reminders after the device restarts.</li><li><code>RECORD_AUDIO</code> — requested only when you first tap the microphone, to let you speak English and have your speech converted to text for pronunciation, tutor chat and interview practice. Audio is not saved by the App.</li><li><code>SCHEDULE_EXACT_ALARM</code> — deliver the study reminder at the time you choose.</li></ul>
+        <h2 id="how-we-use-information">2. How we use information</h2>
+        <ul><li>To provide AI tutoring, interview practice, grading and learning features.</li><li>To apply usage limits, prevent abuse and block inappropriate content.</li><li>To fix crashes, measure and improve the App, and deliver configuration.</li><li>To send local reminders you enable.</li></ul>
+        <h2 id="sharing-and-processors">3. Sharing and processors</h2>
+        <p>We do not sell your personal data. Data is processed by service providers acting for us: Google Firebase (Analytics, Crashlytics, Remote Config), Cloudflare (hosting the AI service and its AI models), and your device's speech recognition and text-to-speech provider. The App contains no advertising SDK.</p>
+        <h2 id="retention">4. Retention</h2>
+        <p>Local data stays on your device until you clear it or uninstall the App. Request text sent to the AI service is processed to return a reply; the service keeps only the last few conversation turns supplied by the App for context. Firebase diagnostics are kept per Google's retention settings. To request deletion of data associated with your device identifier, email contact@tranquilmind.co.</p>
+        <h2 id="your-rights">5. Your rights</h2>
+        <p>Depending on where you live (including GDPR, UK GDPR, CCPA/CPRA, LGPD, PIPEDA), you may request access, correction, deletion, or restriction of your data, and withdraw consent. Email contact@tranquilmind.co. You can revoke microphone and notification permissions at any time in system settings.</p>
+        <h2 id="children">6. Children</h2>
+        <p>The App is not directed to children under 13 (or the minimum age in your country), and we do not knowingly collect their personal data. If you believe a child has provided data, contact us and we will delete it.</p>
+        <h2 id="security">7. Security</h2>
+        <p>Data is sent over HTTPS. No method of transmission or storage is completely secure.</p>
+        <h2 id="international-transfers">8. International transfers</h2>
+        <p>Our providers may process data outside your country. We rely on appropriate safeguards where required.</p>
+        <h2 id="changes">9. Changes</h2>
+        <p>We may update this policy; the date above shows the latest version.</p>
+        <h2 id="contact">10. Contact</h2>
+        <p>Tranquil Mind Technology JSC — contact@tranquilmind.co</p>
+    </article>
+</main>
+
+</body>
+</html>
