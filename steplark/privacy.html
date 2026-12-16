@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0ea5e9">
+    <meta name="description" content="Privacy Policy for Steplark — how we collect, use, and protect your data.">
+    <title>Privacy Policy — Steplark</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --bg-elev: #f8fafc;
+            --bg-card: #ffffff;
+            --border: #e2e8f0;
+            --text: #0f172a;
+            --text-muted: #475569;
+            --text-soft: #64748b;
+            --accent: #0ea5e9;
+            --accent-hover: #0284c7;
+            --accent-soft: #e0f2fe;
+            --radius: 14px;
+            --radius-sm: 8px;
+            --shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px -8px rgba(15,23,42,.08);
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0b1220;
+                --bg-elev: #111a2e;
+                --bg-card: #131d36;
+                --border: #1f2a44;
+                --text: #e2e8f0;
+                --text-muted: #94a3b8;
+                --text-soft: #64748b;
+                --accent: #38bdf8;
+                --accent-hover: #7dd3fc;
+                --accent-soft: #0c2540;
+                --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -8px rgba(0,0,0,.5);
+            }
+        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: color .2s ease, border-color .2s ease;
+        }
+        a:hover { color: var(--accent-hover); border-bottom-color: var(--accent-hover); }
+        a:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+        header.site {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: saturate(180%) blur(14px);
+            -webkit-backdrop-filter: saturate(180%) blur(14px);
+            background: color-mix(in srgb, var(--bg) 80%, transparent);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 14px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 15px;
+            color: var(--text);
+            border-bottom: none;
+        }
+        .brand .dot {
+            width: 28px; height: 28px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--accent), #6366f1);
+            display: grid; place-items: center;
+            color: #fff; font-size: 14px;
+            box-shadow: 0 4px 12px -4px var(--accent);
+        }
+        .nav-meta {
+            font-size: 13px;
+            color: var(--text-soft);
+            display: flex; gap: 14px;
+        }
+        main.shell {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+        @media (min-width: 960px) {
+            main.shell { grid-template-columns: 240px 1fr; }
+        }
+        aside.toc {
+            position: sticky;
+            top: 84px;
+            align-self: start;
+            max-height: calc(100vh - 100px);
+            overflow-y: auto;
+            font-size: 13.5px;
+            display: none;
+        }
+        @media (min-width: 960px) { aside.toc { display: block; } }
+        aside.toc strong {
+            display: block;
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            font-size: 11px;
+            color: var(--text-soft);
+            margin-bottom: 10px;
+        }
+        aside.toc ol {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        aside.toc a {
+            display: block;
+            padding: 6px 10px;
+            border-radius: var(--radius-sm);
+            color: var(--text-muted);
+            border-bottom: none;
+            line-height: 1.4;
+        }
+        aside.toc a:hover {
+            background: var(--bg-elev);
+            color: var(--text);
+        }
+        article {
+            max-width: 72ch;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 40px 36px;
+            box-shadow: var(--shadow);
+        }
+        @media (max-width: 600px) { article { padding: 28px 20px; } }
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 11px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+            border-radius: 999px;
+            margin-bottom: 14px;
+        }
+        h1 {
+            font-size: clamp(28px, 4vw, 36px);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin: 0 0 12px;
+            line-height: 1.2;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin: 38px 0 12px;
+            padding-top: 12px;
+            border-top: 1px solid var(--border);
+            scroll-margin-top: 88px;
+        }
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text);
+            margin: 22px 0 8px;
+        }
+        p { margin: 0 0 14px; color: var(--text-muted); }
+        article p strong, article li strong { color: var(--text); font-weight: 600; }
+        ul {
+            margin: 0 0 14px;
+            padding-left: 22px;
+            color: var(--text-muted);
+        }
+        ul li { margin-bottom: 6px; }
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 18px;
+            font-size: 13.5px;
+            color: var(--text-soft);
+            padding: 12px 16px;
+            background: var(--bg-elev);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            margin-bottom: 28px;
+        }
+        .meta span strong { color: var(--text); font-weight: 600; }
+        .footer-block {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            font-size: 13.5px;
+            color: var(--text-soft);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0 0 20px;
+            font-size: 14px;
+        }
+        thead th {
+            text-align: left;
+            font-weight: 600;
+            color: var(--text);
+            background: var(--bg-elev);
+            padding: 10px 12px;
+            border-bottom: 1px solid var(--border);
+        }
+        tbody td {
+            padding: 10px 12px;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-muted);
+            vertical-align: top;
+        }
+        tbody tr:last-child td { border-bottom: none; }
+        .table-wrap {
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            overflow-x: auto;
+            margin-bottom: 20px;
+        }
+        .table-wrap table { margin: 0; }
+        .callout {
+            background: var(--bg-elev);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: var(--radius-sm);
+            padding: 12px 16px;
+            margin: 0 0 16px;
+            color: var(--text-muted);
+        }
+        .callout strong { color: var(--text); }
+        @media print {
+            header.site, aside.toc { display: none; }
+            main.shell { display: block; padding: 0; }
+            article { box-shadow: none; border: none; padding: 0; max-width: 100%; }
+            h2 { page-break-after: avoid; }
+            a { color: var(--text); }
+        }
+    </style>
+</head>
+<body>
+
+<header class="site">
+    <div class="nav">
+        <a href="#top" class="brand"><span class="dot">P</span>Steplark</a>
+        <div class="nav-meta">
+            <span>Privacy Policy</span>
+            <span>·</span>
+            <span>2026-12-16</span>
+        </div>
+    </div>
+</header>
+
+<main class="shell" id="top">
+
+    <aside class="toc" aria-label="Table of contents">
+        <strong>On this page</strong>
+        <ol>
+            <li><a href="#who-we-are">1. Who we are</a></li>
+            <li><a href="#summary">2. Summary</a></li>
+            <li><a href="#information-we-process">3. Information we process</a></li>
+            <li><a href="#permissions-the-app-requests">4. Permissions the App requests</a></li>
+            <li><a href="#how-we-use-information">5. How we use information</a></li>
+            <li><a href="#third-party-services">6. Third-party services</a></li>
+            <li><a href="#sharing">7. Sharing</a></li>
+            <li><a href="#retention-and-deletion">8. Retention and deletion</a></li>
+            <li><a href="#security">9. Security</a></li>
+            <li><a href="#children">10. Children</a></li>
+            <li><a href="#your-rights">11. Your rights</a></li>
+            <li><a href="#international-transfers">12. International transfers</a></li>
+            <li><a href="#changes">13. Changes</a></li>
+            <li><a href="#contact">14. Contact</a></li>
+        </ol>
+    </aside>
+
+    <article>
+        <span class="eyebrow">Legal · Privacy</span>
+        <h1>Privacy Policy</h1>
+
+        <div class="meta">
+            <span><strong>App:</strong> Steplark</span>
+            <span><strong>Effective:</strong> 2026-12-16</span>
+            <span><strong>Last Updated:</strong> 2026-12-16</span>
+        </div>
+
+        <p>This Privacy Policy explains how Tranquil Mind Technology JSC ("we", "us", "our") handles information when you use the Steplark mobile application ("the App"). Policy URL: https://policy.tranquilmind.co/steplark/privacy</p>
+        <h2 id="who-we-are">1. Who we are</h2>
+        <p>Tranquil Mind Technology JSC, No. 3, Alley 98, Vu Trong Phung Street, Thanh Xuan Ward, Hanoi City, Vietnam. Contact: <strong>contact@tranquilmind.co</strong></p>
+        <h2 id="summary">2. Summary</h2>
+        <p>Steplark counts your steps and shows your daily progress. There is no account and no sign-in. Your step history and goals are stored on your device. We do not sell your personal data.</p>
+        <h2 id="information-we-process">3. Information we process</h2>
+        <ul><li><strong>Step and activity data.</strong> Steps, daily goals, streaks and weekly challenges are calculated from your phone's motion sensor and stored locally on your device.</li><li><strong>Approximate and precise location.</strong> If you use the route map, the App uses your location to draw your walk on a map. Location is used on your device and is not stored on our servers.</li><li><strong>Device and usage data.</strong> Through Firebase Analytics, Firebase Crashlytics and Firebase Remote Config we collect app interactions, crash logs, diagnostics and device information (device model, OS version, app version, language, approximate region).</li><li><strong>Advertising data.</strong> The App shows ads. Our ad partners may collect the Advertising ID, IP address and device information to deliver and measure ads.</li><li><strong>Purchase data.</strong> If you buy a subscription or one-time purchase, Google Play processes the payment. We receive purchase status only, never your card details.</li></ul>
+        <h2 id="permissions-the-app-requests">4. Permissions the App requests</h2>
+        <ul><li><strong>ACTIVITY_RECOGNITION</strong> — to count your steps.</li><li><strong>ACCESS_FINE_LOCATION</strong> and <strong>ACCESS_COARSE_LOCATION</strong> — to show your position on the walking map.</li><li><strong>POST_NOTIFICATIONS</strong> — to send goal reminders and progress notifications.</li><li><strong>FOREGROUND_SERVICE</strong> and <strong>FOREGROUND_SERVICE_HEALTH</strong> — to keep counting steps while the App is in the background.</li><li><strong>RECEIVE_BOOT_COMPLETED</strong> — to resume step counting after your phone restarts.</li><li><strong>SCHEDULE_EXACT_ALARM</strong> — to deliver reminders at the time you choose.</li><li><strong>INTERNET</strong> and <strong>ACCESS_NETWORK_STATE</strong> — to load maps, ads, configuration and to report crashes.</li><li><strong>com.google.android.gms.permission.AD_ID</strong> — to let ad partners use the Advertising ID. You can reset or delete it in your device settings.</li></ul>
+        <p>You can revoke any runtime permission at any time in your device settings; step counting or the map may stop working.</p>
+        <h2 id="how-we-use-information">5. How we use information</h2>
+        <p>To provide step counting, reminders and maps; to keep the App stable (crash reports); to understand usage and improve features; to show and measure ads; to process purchases; and to comply with law.</p>
+        <h2 id="third-party-services">6. Third-party services</h2>
+        <p>Google Play Services and Google Play Billing, Google Maps, Firebase (Analytics, Crashlytics, Remote Config), Google AdMob with mediation partners (including Meta Audience Network and Pangle), and the Google User Messaging Platform for consent. Each has its own privacy policy. Where required (EEA, UK), we ask for your consent to personalised ads and you can change it in the App settings.</p>
+        <h2 id="sharing">7. Sharing</h2>
+        <p>We share data only with the service providers above, to comply with law, or to protect rights and safety. We do not sell personal data.</p>
+        <h2 id="retention-and-deletion">8. Retention and deletion</h2>
+        <p>Step data stays on your device until you clear the App's data or uninstall it. Analytics and crash data are kept by Google under Firebase retention settings. To request deletion of data associated with your device identifiers, email contact@tranquilmind.co.</p>
+        <h2 id="security">9. Security</h2>
+        <p>Data is transmitted over HTTPS. No method of storage or transmission is completely secure.</p>
+        <h2 id="children">10. Children</h2>
+        <p>The App is not directed to children under 13 and we do not knowingly collect their personal data. If you believe a child has provided data, contact us and we will delete it.</p>
+        <h2 id="your-rights">11. Your rights</h2>
+        <p>Depending on where you live, you may have the right to access, correct, delete or restrict processing of your data, to withdraw consent and to complain to your data authority. Contact contact@tranquilmind.co.</p>
+        <h2 id="international-transfers">12. International transfers</h2>
+        <p>Our providers may process data in countries other than yours, under appropriate safeguards.</p>
+        <h2 id="changes">13. Changes</h2>
+        <p>We may update this policy; changes are posted here with a new date.</p>
+        <h2 id="contact">14. Contact</h2>
+        <p>Tranquil Mind Technology JSC No. 3, Alley 98, Vu Trong Phung Street, Thanh Xuan Ward, Hanoi City, Vietnam Email: <strong>contact@tranquilmind.co</strong></p>
+        <p>© 2026 Tranquil Mind Technology JSC. All rights reserved.</p>
+    </article>
+</main>
+
+</body>
+</html>
