@@ -198,12 +198,12 @@
         }
         p { margin: 0 0 14px; color: var(--text-muted); }
         article p strong, article li strong { color: var(--text); font-weight: 600; }
-        ul {
+        ul, article ol {
             margin: 0 0 14px;
             padding-left: 22px;
             color: var(--text-muted);
         }
-        ul li { margin-bottom: 6px; }
+        ul li, article ol li { margin-bottom: 6px; }
         .meta {
             display: flex;
             flex-wrap: wrap;
@@ -283,7 +283,7 @@
         <div class="nav-meta">
             <span>Privacy Policy</span>
             <span>·</span>
-            <span>2026-12-10</span>
+            <span>2026-12-17</span>
         </div>
     </div>
 </header>
@@ -297,9 +297,9 @@
             <li><a href="#how-we-use-information">2. How we use information</a></li>
             <li><a href="#third-party-services">3. Third-party services</a></li>
             <li><a href="#how-we-share-information">4. How we share information</a></li>
-            <li><a href="#legal-bases">5. Legal bases (EEA/UK — GDPR)</a></li>
+            <li><a href="#legal-bases">5. Legal bases (EEA and UK)</a></li>
             <li><a href="#data-retention">6. Data retention</a></li>
-            <li><a href="#your-rights">7. Your rights</a></li>
+            <li><a href="#your-rights">7. Your rights and data deletion</a></li>
             <li><a href="#childrens-privacy">8. Children&#x27;s privacy</a></li>
             <li><a href="#international-data-transfers">9. International data transfers</a></li>
             <li><a href="#data-security">10. Data security</a></li>
@@ -314,40 +314,57 @@
 
         <div class="meta">
             <span><strong>App:</strong> Dialpine</span>
-            <span><strong>Effective:</strong> 2026-12-10</span>
-            <span><strong>Last Updated:</strong> 2026-12-10</span>
+            <span><strong>Effective:</strong> 2026-12-17</span>
+            <span><strong>Last Updated:</strong> 2026-12-17</span>
         </div>
 
         <p>Dialpine ("the App", "we", "us", "our"), operated by Tranquil Mind Technology JSC, respects your privacy. This Privacy Policy explains what information we collect, how we use and share it, and the choices and rights you have. By using the App, you agree to this Policy.</p>
-        <p>Dialpine is a call-blocking and caller-lookup app: it screens incoming calls against your own block, spam and always-allow lists, shows which numbers were just blocked and why, and lets you look up a number. You do not need to create an account to use it.</p>
+        <p>Dialpine is a call-blocking app. It checks incoming calls against lists you control, shows which calls were stopped and why, and lets you check a number against your own contacts and lists. You do not need to create an account to use it.</p>
         <h2 id="information-we-collect">1. Information we collect</h2>
-        <p><strong>Stored only on your device (not sent to us):</strong> your block list, spam list, always-allow list, the call journal (numbers, time, type, notes and tags you add), your language and theme choices, and your contacts as read for display. The App does not request the call-log permission (READ_CALL_LOG) and does not read SMS.</p>
-        <p><strong>Collected automatically and sent to our service providers:</strong> device and advertising identifiers (including the Android advertising ID and the Meta advertiser ID), IP-derived approximate location, app activity and install or ad-interaction events, crash logs and diagnostics, ad interaction data, and purchase status.</p>
-        <p><strong>Permissions the App declares (Android):</strong> <code>AD_ID</code>, <code>BIND_NOTIFICATION_LISTENER_SERVICE</code>, <code>CALL_PHONE</code>, <code>INTERNET</code>, <code>POST_NOTIFICATIONS</code>, <code>READ_CONTACTS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code></p>
-        <ul><li><strong>Contacts (READ_CONTACTS):</strong> to show your contact names in the app and to recognise callers who are in your contacts.</li><li><strong>Phone call (CALL_PHONE):</strong> to place a call when you tap a contact.</li><li><strong>Call screening role:</strong> the system role that lets Dialpine decide whether an incoming call rings or is blocked, using your lists.</li><li><strong>Notification access (BIND_NOTIFICATION_LISTENER_SERVICE):</strong> optional; only if you turn on "Unseen", to keep messages from chat apps you choose. These messages stay on your device.</li><li><strong>Notifications (POST_NOTIFICATIONS):</strong> to show alerts.</li><li><strong>Run at start-up (RECEIVE_BOOT_COMPLETED) and ignore battery optimisation (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS):</strong> so call screening keeps working after a restart.</li><li><strong>Internet (INTERNET) and advertising ID (AD_ID):</strong> for ads, analytics and crash reports below.</li></ul>
+        <h3>1.1 Information that stays on your device</h3>
+        <p>The App stores or reads the following on your device. We do not send it to our servers or to our advertising and analytics partners:</p>
+        <ul><li><strong>Your lists:</strong> your block list, spam list and always-allow list.</li><li><strong>Call records made by the App:</strong> the number, time and result of incoming calls that Android passes to the App for screening, and any notes or tags you add.</li><li><strong>Contacts:</strong> names and numbers, read to show your contacts and recognise callers you have saved.</li><li><strong>Notification content:</strong> if you turn on notification access, the App saves the app name, title, text and time of notifications from other apps, which can include messages. They appear in the "Unseen" list, where you can delete them.</li><li><strong>Settings:</strong> your language, theme and other preferences.</li></ul>
+        <p><strong>Device backup.</strong> If backup is turned on in your Android settings, Android may include App data in the backup kept in your own Google account. You can manage this in your device settings. Google handles that backup under its own terms, and we cannot access it.</p>
+        <h3>1.2 Information collected automatically and sent to our partners</h3>
+        <ul><li><strong>Device and advertising identifiers,</strong> such as the Android advertising ID and app installation identifiers.</li><li><strong>Approximate location</strong> estimated from your IP address. The App does not request location permission.</li><li><strong>App activity,</strong> such as screens opened, buttons tapped, app installs, and ads viewed or tapped.</li><li><strong>Installed apps.</strong> Advertising and measurement partners may detect whether certain other apps are present on your device.</li><li><strong>Crash logs and diagnostics,</strong> such as device model, Android version and error details.</li><li><strong>Purchase information,</strong> if you buy a subscription: the product and its status. Google Play handles your payment details, and we do not receive your card number.</li></ul>
+        <p>If you email us, we also receive your email address and whatever you include in your message.</p>
+        <h3>1.3 Permissions</h3>
+        <div class="table-wrap"><table><thead><tr><th>Permission or access</th><th>Why the App uses it</th></tr></thead><tbody><tr><td>Contacts (<code>READ_CONTACTS</code>)</td><td>To show your contacts and recognise saved callers</td></tr><tr><td>Phone calls (<code>CALL_PHONE</code>)</td><td>To place a call when you tap a contact</td></tr><tr><td>Default caller ID and spam app role</td><td>To let the App reject or silence incoming calls using your lists</td></tr><tr><td>Notification access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>)</td><td>Optional. To save notifications for the "Unseen" list</td></tr><tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>To show alerts and reminders</td></tr><tr><td>Run at start-up (<code>RECEIVE_BOOT_COMPLETED</code>)</td><td>To restore scheduled notifications after a restart</td></tr><tr><td>Ignore battery optimisation (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>)</td><td>To allow the App to ask Android not to restrict it in the background</td></tr><tr><td>Internet and network status (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>)</td><td>For advertising, analytics, crash reports and app configuration</td></tr><tr><td>Advertising ID and Android ad services (<code>AD_ID</code>, <code>ACCESS_ADSERVICES_*</code>)</td><td>For advertising and measurement</td></tr></tbody></table></div>
+        <p>You can refuse or withdraw contacts, notification access, notifications and the caller ID role in your Android settings. The related features will stop working. The App does not request permission to read your call log or SMS.</p>
         <h2 id="how-we-use-information">2. How we use information</h2>
-        <p>Provide and operate the App; remember your settings; show advertising and measure it; analytics and improvement; detect crashes and fraud; process purchases; comply with the law.</p>
+        <p>We use information to:</p>
+        <ul><li>screen calls and provide the App's other features;</li><li>remember your settings;</li><li>show advertising and measure how it performs;</li><li>understand how the App is used and improve it;</li><li>find and fix crashes, and prevent fraud and invalid ad activity;</li><li>process and confirm purchases;</li><li>answer your requests and comply with the law.</li></ul>
         <h2 id="third-party-services">3. Third-party services</h2>
-        <div class="table-wrap"><table><thead><tr><th>Service</th><th>Purpose</th><th>Policy</th></tr></thead><tbody><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config)</td><td>usage analytics, crash reports, configuration</td><td>https://policy.google.com/privacy</td></tr><tr><td>Google AdMob / Google Mobile Ads</td><td>advertising</td><td>https://policy.google.com/privacy</td></tr><tr><td>Adjust</td><td>install attribution and ad measurement</td><td>https://www.adjust.com/terms/privacy-policy/</td></tr><tr><td>Google Play Billing</td><td>purchases and subscriptions</td><td>https://policy.google.com/privacy</td></tr><tr><td>Meta (Facebook SDK)</td><td>app event analytics, install attribution and advertising measurement; the SDK may collect your advertiser ID and app events for these purposes</td><td>https://www.facebook.com/privacy/policy/</td></tr></tbody></table></div>
-        <p><strong>Ad consent.</strong> Where required (EEA/UK) we ask for your consent through Google's User Messaging Platform before personalised ads, and you can change it later. <strong>Advertising ID.</strong> You can reset or delete your advertising ID, or opt out of ad personalisation, in your Android settings (Settings → Google → Ads). For Meta's own controls, see the Meta privacy policy linked above.</p>
+        <div class="table-wrap"><table><thead><tr><th>Service</th><th>Purpose</th><th>Privacy policy</th></tr></thead><tbody><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config)</td><td>Usage analytics, crash reports, app configuration</td><td>https://policies.google.com/privacy</td></tr><tr><td>Google AdMob</td><td>Advertising</td><td>https://policies.google.com/privacy</td></tr><tr><td>Google Play (including Play Billing)</td><td>App updates, purchases and subscriptions</td><td>https://policies.google.com/privacy</td></tr><tr><td>Adjust</td><td>Install attribution and ad measurement</td><td>https://www.adjust.com/terms/privacy-policy/</td></tr><tr><td>Meta (Facebook SDK and Audience Network)</td><td>Advertising, app events and measurement</td><td>https://www.facebook.com/privacy/policy/</td></tr><tr><td>Pangle</td><td>Advertising</td><td>https://www.pangleglobal.com/privacy</td></tr><tr><td>Mintegral</td><td>Advertising</td><td>https://www.mintegral.com/en/privacy</td></tr><tr><td>AppLovin</td><td>Advertising</td><td>https://legal.applovin.com/privacy/</td></tr><tr><td>Liftoff (Vungle)</td><td>Advertising</td><td>https://liftoff.ai/privacy-policy/</td></tr><tr><td>InMobi</td><td>Advertising</td><td>https://www.inmobi.com/privacy-policy</td></tr><tr><td>Digital Turbine (DT Exchange, formerly Fyber)</td><td>Advertising</td><td>https://www.digitalturbine.com/privacy-policy/</td></tr><tr><td>BIGO Ads</td><td>Advertising</td><td>https://www.bigossp.com/guide/sdk/privacy</td></tr></tbody></table></div>
+        <p>These partners process information under their own privacy policies. Not every partner is active in every country or at all times.</p>
+        <p><strong>Ad consent.</strong> Where required, including the European Economic Area (EEA) and the UK, the App shows Google's consent form before it loads ads. To see the form again and change your choice, clear the App's data in your Android settings. This also erases your lists and other data saved in the App. You can also contact us for help.</p>
+        <p><strong>Advertising ID.</strong> You can reset or delete your advertising ID, or turn off ad personalisation, in your Android settings. The menu names vary by device. You will still see ads, but they may be less relevant.</p>
         <h2 id="how-we-share-information">4. How we share information</h2>
-        <p>We do not sell personal information for money. We share information with the third parties above to provide the service, for legal reasons, and in a business transfer. Because the App shows personalised ads where you allow it, some U.S. state laws treat this as "sharing" of identifiers for targeted advertising; you may opt out in your Android ad settings or by contacting us.</p>
-        <h2 id="legal-bases">5. Legal bases (EEA/UK — GDPR)</h2>
-        <p>Consent (personalised ads, analytics where required); legitimate interests (core functionality, security, improvement); contract and legal obligation (purchases).</p>
+        <p>We do not sell personal information for money. We share the information in section 1.2:</p>
+        <ul><li>with the third parties in section 3, for the purposes listed there;</li><li>when the law requires it, or to protect rights, safety and security;</li><li>as part of a merger, acquisition or sale of assets.</li></ul>
+        <p>Some U.S. state laws may treat sharing identifiers for personalised advertising as a "sale" or "sharing" of personal information, or as targeted advertising. You can opt out by deleting your advertising ID in your Android settings or by contacting us.</p>
+        <h2 id="legal-bases">5. Legal bases (EEA and UK)</h2>
+        <ul><li><strong>Consent:</strong> personalised advertising, and analytics and device permissions where consent is required.</li><li><strong>Legitimate interests:</strong> providing core features, keeping the App secure, preventing fraud, and improving the App.</li><li><strong>Contract:</strong> providing purchases you request.</li><li><strong>Legal obligation:</strong> keeping records and responding to lawful requests.</li></ul>
+        <p>You can withdraw consent at any time. This does not affect processing that took place before you withdrew it.</p>
         <h2 id="data-retention">6. Data retention</h2>
-        <p>Data on your device stays until you delete it or uninstall the App. Data held by our service providers is kept only as long as necessary or as required by law; crash and diagnostic data for a limited period.</p>
-        <h2 id="your-rights">7. Your rights</h2>
-        <p>Under GDPR you may access, correct, delete, port, object to, or restrict processing, withdraw consent, and complain to a data protection authority. Under CCPA/CPRA you may know, delete, correct, opt out of sale/sharing and targeted ads, and not be discriminated against. Residents of other regions (for example LGPD, PIPEDA) have similar rights. Contact us at the address below; because there is no account, please include your advertising ID or device details so we can find your data.</p>
+        <ul><li><strong>On your device:</strong> data stays until you delete it, clear the App's data or uninstall the App. The App keeps up to 500 saved notifications and removes older ones first. A copy may remain in your Android backup until you delete it or it expires.</li><li><strong>With our partners:</strong> data is kept for the periods set in their policies and our service settings.</li><li><strong>Support emails:</strong> we keep these as long as needed to answer you and meet legal obligations.</li></ul>
+        <h2 id="your-rights">7. Your rights and data deletion</h2>
+        <p><strong>EEA and UK (GDPR).</strong> You may ask to access, correct, delete or receive a copy of your data, restrict or object to its use, and withdraw consent. You may also complain to your data protection authority.</p>
+        <p><strong>California (CCPA/CPRA) and other U.S. states.</strong> Depending on where you live, you may ask to know, correct or delete your personal information, and opt out of its sale, sharing or use for targeted advertising. We will not discriminate against you for using these rights.</p>
+        <p><strong>Other regions.</strong> Laws such as Brazil's LGPD and Canada's PIPEDA may give you similar rights.</p>
+        <p><strong>How to delete your data:</strong></p>
+        <ol><li>To delete data on your device, clear the App's data in Android settings or uninstall the App.</li><li>To request deletion of data held by us or our partners, email <strong>contact@tranquilmind.co</strong> with the subject "Dialpine data deletion". The App has no accounts, so please include your advertising ID to help us find your data. Send the request before you reset or delete that ID.</li></ol>
+        <p>We will respond within the time required by applicable law. We may need to confirm that the request concerns your device. Some data may be kept where the law requires it.</p>
         <h2 id="childrens-privacy">8. Children's privacy</h2>
-        <p>Dialpine is not directed to children under 13 (or the higher age of digital consent in your country). We do not knowingly collect personal information from children; if you believe a child has given us information, contact us and we will delete it.</p>
+        <p>The App is not directed to children under 13, or under the higher age of digital consent in your country. We do not knowingly collect personal information from children. If you believe a child has given us information, contact us and we will take steps to delete it.</p>
         <h2 id="international-data-transfers">9. International data transfers</h2>
-        <p>Data may be processed outside your country, including in the United States. Where required we rely on safeguards such as Standard Contractual Clauses.</p>
+        <p>We and our partners may process data outside your country, including in Vietnam and the United States. Where required, transfers rely on safeguards such as Standard Contractual Clauses.</p>
         <h2 id="data-security">10. Data security</h2>
-        <p>We use encryption in transit (HTTPS/TLS) and reasonable measures to protect data. No method is 100% secure.</p>
+        <p>We use reasonable measures to protect information, and information sent to our partners is encrypted in transit. No method of storage or transmission is completely secure. Use a screen lock to protect the data saved on your device.</p>
         <h2 id="changes-to-this-policy">11. Changes to this Policy</h2>
-        <p>We may update this Policy. Material changes are posted here with a new date; continued use means you accept the update.</p>
+        <p>We may update this Policy. We will post changes on this page with a new date and, where the law requires it, give you further notice or ask for your consent.</p>
         <h2 id="contact-us">12. Contact us</h2>
-        <p>Tranquil Mind Technology JSC No. 3, Alley 98, Vu Trong Phung Street, Thanh Xuan Ward, Hanoi City, Vietnam Email: <strong>contact@tranquilmind.co</strong></p>
+        <p>Tranquil Mind Technology JSC<br>No. 3, Alley 98, Vu Trong Phung Street, Thanh Xuan Ward, Hanoi City, Vietnam<br>Email: <strong>contact@tranquilmind.co</strong></p>
         <p>© 2026 Tranquil Mind Technology JSC (@Tranquil Mind Technology JSC). All rights reserved.</p>
     </article>
 </main>
