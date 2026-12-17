@@ -283,7 +283,7 @@
         <div class="nav-meta">
             <span>Privacy Policy</span>
             <span>·</span>
-            <span>December 09, 2026</span>
+            <span>December 17, 2026</span>
         </div>
     </div>
 </header>
@@ -293,16 +293,19 @@
     <aside class="toc" aria-label="Table of contents">
         <strong>On this page</strong>
         <ol>
-            <li><a href="#information-we-collect">1. Information we collect</a></li>
+            <li><a href="#information-we-collect">1. Information we use and collect</a></li>
             <li><a href="#how-we-use-information">2. How we use information</a></li>
-            <li><a href="#sharing">3. Sharing</a></li>
-            <li><a href="#retention-and-deletion">4. Retention and deletion</a></li>
-            <li><a href="#your-rights">5. Your rights</a></li>
-            <li><a href="#children">6. Children</a></li>
-            <li><a href="#security">7. Security</a></li>
-            <li><a href="#international-transfers">8. International transfers</a></li>
-            <li><a href="#changes">9. Changes</a></li>
-            <li><a href="#contact">10. Contact</a></li>
+            <li><a href="#third-party-services">3. Third-party services</a></li>
+            <li><a href="#sharing">4. How we share information</a></li>
+            <li><a href="#legal-bases">5. Legal bases (EEA and UK)</a></li>
+            <li><a href="#retention-and-deletion">6. Data retention and deletion</a></li>
+            <li><a href="#your-rights">7. Your rights</a></li>
+            <li><a href="#children">8. Children&#x27;s privacy</a></li>
+            <li><a href="#international-transfers">9. International data transfers</a></li>
+            <li><a href="#security">10. Data security</a></li>
+            <li><a href="#other-peoples-information">11. Other people&#x27;s information</a></li>
+            <li><a href="#changes">12. Changes to this Policy</a></li>
+            <li><a href="#contact">13. Contact us</a></li>
         </ol>
     </aside>
 
@@ -312,35 +315,62 @@
 
         <div class="meta">
             <span><strong>App:</strong> Calltrove</span>
-            <span><strong>Effective:</strong> December 09, 2026</span>
-            <span><strong>Last Updated:</strong> December 09, 2026</span>
+            <span><strong>Effective:</strong> December 17, 2026</span>
+            <span><strong>Last Updated:</strong> December 17, 2026</span>
         </div>
 
-        <p><strong>Effective date:</strong> 9 December 2026 <strong>Operator:</strong> Tranquil Mind Technology JSC ("we", "us") <strong>Contact:</strong> contact@tranquilmind.co</p>
-        <p>Calltrove ("the App") is a caller-ID, spam-blocker and call-journal app for Android. This policy explains what the App accesses, what leaves your device, and the choices you have.</p>
-        <h2 id="information-we-collect">1. Information we collect</h2>
-        <p><strong>On-device data (not uploaded by us).</strong> The App reads your contacts to match incoming/dialed numbers to names, screens incoming calls to silence or block numbers you have marked as spam, and reads notification content from supported messengers (Facebook, Instagram, WhatsApp, Telegram) to show messages you have not yet opened. Our App code contains no server upload of contacts, call data or notification content; this data is processed locally on your device. The App also keeps a call journal on your device: numbers of incoming calls it screened (allowed, blocked or silenced) and of calls you place from the App, with the time, plus any notes and tags you add. This journal is built by the App itself, is stored only in the App's private storage and is never uploaded by us. Backups are files you create yourself with the "Back up journal" button and save or share where you choose; restoring reads a file you pick. Preferences and reminder settings are stored locally.</p>
-        <p><strong>Data collected through third-party SDKs.</strong></p>
-        <ul><li>Firebase Analytics, Crashlytics and Remote Config (Google): app usage events, crash reports, device model/OS version, app instance identifiers, and configuration values.</li><li>Advertising: Google AdMob with mediation adapters (Meta Audience Network, Pangle, Mintegral, AppLovin, Unity Ads, Bigo Ads). These collect the Android advertising ID, IP address, device and ad-interaction data to serve and measure ads. The App declares the <code>AD_ID</code> permission for this purpose.</li><li>Google Play Billing (Google): handles in-app purchases and subscriptions; we receive purchase status only, not your payment details.</li><li>Adjust: attribution and ad-revenue measurement (advertising ID, device and install data).</li><li>Meta (Facebook) SDK: app-event and advertiser-ID data as configured in the App.</li><li>Consent: where required (e.g. EEA/UK), a consent form based on the IAB TCF is shown before personalised advertising.</li></ul>
-        <p><strong>Permissions the App declares (Android):</strong> <code>android.permission.INTERNET</code> (network access for ads, analytics and remote configuration); <code>com.google.android.gms.permission.AD_ID</code> (read the advertising ID for ads and attribution); <code>android.permission.READ_CONTACTS</code> (match phone numbers to your saved contact names and show your contact list); <code>android.permission.CALL_PHONE</code> (place a call directly when you tap a number in the App); <code>android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code> (let you exempt the App from battery optimisation so the notification listener and reminders are not stopped in the background; it is a settings request you can decline); <code>android.permission.POST_NOTIFICATIONS</code> (show alerts and daily reminders); <code>android.permission.RECEIVE_BOOT_COMPLETED</code> (re-schedule local reminders after the device restarts); <code>android.permission.BIND_NOTIFICATION_LISTENER_SERVICE</code> (system-level permission for the App's notification listener service, which reads notifications from supported messenger apps to show unseen messages; it is active only after you enable "Notification access" for Calltrove in Android settings and you can revoke it at any time). The App also registers a call-screening service (<code>android.permission.BIND_SCREENING_SERVICE</code>, held by the system) to block or silence calls you have marked as spam. The App does not request call-log, SMS or phone-state permissions: the call journal is recorded by the App itself from calls it screens or places, not read from your phone's call log.</p>
+        <p>Calltrove ("the App", "we", "us", "our"), operated by Tranquil Mind Technology JSC, respects your privacy. This Privacy Policy explains what information the App uses, what leaves your device, and the choices and rights you have. By using the App, you acknowledge this Policy.</p>
+        <p>Calltrove is an Android app that blocks or silences calls from numbers you choose, keeps a call journal with your notes, checks numbers against your contacts and lists, and collects notifications in one place. You do not need to create an account to use it.</p>
+        <p><strong>In short</strong></p>
+        <ul><li>Your contacts, block and spam lists, call journal and collected notifications are stored on your device. We do not upload them to our servers.</li><li>Advertising, analytics and crash-reporting services in the App do receive device identifiers and usage data.</li><li>If Android backup is turned on, your device may copy App data to your own Google account.</li></ul>
+        <h2 id="information-we-collect">1. Information we use and collect</h2>
+        <h3>1.1 Information kept on your device</h3>
+        <p>We do not upload the following to our servers.</p>
+        <div class="table-wrap"><table><thead><tr><th>Information</th><th>How the App uses it</th></tr></thead><tbody><tr><td><strong>Contacts</strong> (names and phone numbers)</td><td>To show and search your contacts and check whether a number is saved</td></tr><tr><td><strong>Incoming call numbers</strong></td><td>To reject or silence calls on your lists, after you make Calltrove your caller ID and spam app</td></tr><tr><td><strong>Block and spam lists</strong></td><td>To apply the choices you made</td></tr><tr><td><strong>Call journal</strong></td><td>Number, time and type of calls the App screens or places, plus notes and tags you add. The App does not read your phone's existing call log</td></tr><tr><td><strong>Notifications</strong></td><td>If you turn on notification access, the App stores the app name, title, text and time of notifications from <strong>any app</strong> on your device, up to the latest 500. These may include private messages or security codes</td></tr><tr><td><strong>Settings</strong></td><td>Language, theme and other preferences</td></tr></tbody></table></div>
+        <p><strong>Files you export.</strong> When you back up your journal, the App creates a file containing phone numbers and notes. You choose where to save or share it, and you are responsible for that copy.</p>
+        <p><strong>Android backup.</strong> If backup is enabled on your device, Android may include App data in the backup stored in your Google account. Google handles that backup under its own terms. You can turn it off in your device settings.</p>
+        <h3>1.2 Information collected automatically</h3>
+        <p>The services listed in section 3 collect information from your device over the internet:</p>
+        <ul><li><strong>Device and advertising identifiers</strong>, such as the Android advertising ID and app instance IDs.</li><li><strong>Device information</strong>, such as model, Android version, language and IP address.</li><li><strong>Approximate location</strong>, estimated from your IP address. The App does not request access to your device's location.</li><li><strong>App activity</strong>, such as screens viewed, buttons tapped, and ads shown or tapped.</li><li><strong>Installed-app information.</strong> The App can check whether certain messaging apps are installed. Advertising services may also detect whether certain apps are present.</li><li><strong>Crash logs and diagnostics</strong>, used to find and fix faults.</li><li><strong>Purchase status</strong>, if you buy a subscription. Google Play processes the payment, and we do not receive your card details.</li></ul>
+        <h3>1.3 Permissions</h3>
+        <div class="table-wrap"><table><thead><tr><th>Permission</th><th>Why it is requested</th></tr></thead><tbody><tr><td>Contacts</td><td>Show your contacts and check numbers against them</td></tr><tr><td>Phone calls</td><td>Place a call when you tap a number</td></tr><tr><td>Caller ID and spam app role</td><td>Screen incoming calls and apply your lists</td></tr><tr><td>Notification access</td><td>Show collected notifications in the Unseen tab</td></tr><tr><td>Notifications</td><td>Show alerts from the App</td></tr><tr><td>Run at startup</td><td>Restore scheduled alerts after a restart</td></tr><tr><td>Ignore battery optimization</td><td>Declared so the App can ask to keep running in the background</td></tr><tr><td>Internet and advertising ID</td><td>Ads, analytics, crash reporting and remote settings</td></tr></tbody></table></div>
+        <p>You can refuse or withdraw access in Android settings. Features that depend on it will stop working.</p>
         <h2 id="how-we-use-information">2. How we use information</h2>
-        <p>To provide caller identification, spam blocking and unseen-message features and your call journal (notes, tags, backup and restore); to show ads and measure their performance; to monitor stability and fix crashes; to deliver reminders; and to comply with law.</p>
-        <h2 id="sharing">3. Sharing</h2>
-        <p>We share data only with the service providers listed in section 1, acting under their own terms and privacy policies (Google, Meta, Adjust, Pangle, Mintegral, AppLovin, Unity, Bigo). We do not sell your contacts, call journal or notification content.</p>
-        <h2 id="retention-and-deletion">4. Retention and deletion</h2>
-        <p>Local data, including the call journal and any backup files you created, stays on your device until you clear the App's storage, delete journal entries or uninstall the App (backup files you saved elsewhere stay until you delete them). Notification access, contacts and phone permissions can be revoked in Android Settings. Analytics/advertising data held by providers follows their retention schedules; you may reset your advertising ID in Android Settings → Privacy → Ads. To request deletion of data we hold, email contact@tranquilmind.co.</p>
-        <h2 id="your-rights">5. Your rights</h2>
-        <p>Depending on your region (GDPR, UK GDPR, CCPA/CPRA, LGPD, PIPEDA) you may have rights to access, correct, delete, restrict or port your data, and to withdraw consent or opt out of targeted advertising. Contact contact@tranquilmind.co; we respond within the period required by applicable law.</p>
-        <h2 id="children">6. Children</h2>
-        <p>The App is not directed to children under 13 (or the higher age required locally) and we do not knowingly collect their data. If you believe a child has provided data, contact us and we will delete it.</p>
-        <h2 id="security">7. Security</h2>
-        <p>Data in transit to our providers uses HTTPS. No method of storage is completely secure.</p>
-        <h2 id="international-transfers">8. International transfers</h2>
-        <p>Providers may process data outside your country, under safeguards such as standard contractual clauses where required.</p>
-        <h2 id="changes">9. Changes</h2>
-        <p>We will post updates here and revise the effective date.</p>
-        <h2 id="contact">10. Contact</h2>
-        <p>Tranquil Mind Technology JSC — contact@tranquilmind.co</p>
+        <p>We use information to:</p>
+        <ul><li>provide call blocking, number lookup, the journal and the Unseen tab;</li><li>show and measure ads, including personalized ads where permitted;</li><li>understand how the App is used and improve it;</li><li>find and fix crashes;</li><li>detect fraud, invalid ad traffic and misuse;</li><li>process and confirm purchases;</li><li>meet legal obligations.</li></ul>
+        <p>We do not use your contacts, journal, lists or collected notifications for advertising.</p>
+        <h2 id="third-party-services">3. Third-party services</h2>
+        <div class="table-wrap"><table><thead><tr><th>Service</th><th>Purpose</th><th>Privacy policy</th></tr></thead><tbody><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config)</td><td>Analytics, crash reports, app settings</td><td>https://policies.google.com/privacy</td></tr><tr><td>Google AdMob</td><td>Advertising</td><td>https://policies.google.com/technologies/ads</td></tr><tr><td>Google Play Billing</td><td>Purchases</td><td>https://policies.google.com/privacy</td></tr><tr><td>Meta (Facebook SDK, Audience Network)</td><td>Advertising and measurement</td><td>https://www.facebook.com/privacy/policy</td></tr><tr><td>Adjust</td><td>Attribution and ad-revenue measurement</td><td>https://www.adjust.com/terms/privacy-policy/</td></tr><tr><td>AppLovin</td><td>Advertising</td><td>https://legal.applovin.com/privacy/</td></tr><tr><td>Pangle</td><td>Advertising</td><td>https://www.pangleglobal.com/privacy</td></tr><tr><td>Mintegral</td><td>Advertising</td><td>https://www.mintegral.com/en/privacy</td></tr><tr><td>Liftoff Monetize (Vungle)</td><td>Advertising</td><td>https://liftoff.io/privacy-policy/</td></tr><tr><td>InMobi</td><td>Advertising</td><td>https://www.inmobi.com/privacy-policy</td></tr><tr><td>DT Exchange (Digital Turbine, formerly Fyber)</td><td>Advertising</td><td>https://www.digitalturbine.com/privacy-policy/</td></tr><tr><td>BIGO Ads</td><td>Advertising</td><td>https://www.bigossp.com/guide/sdk/privacy</td></tr></tbody></table></div>
+        <p>These providers handle information under their own policies.</p>
+        <p><strong>Ad consent.</strong> Where required, including in the European Economic Area (EEA) and the United Kingdom (UK), the App shows a consent form before requesting ads. To be asked again, clear the App's storage in Android settings. This also deletes your lists, journal and collected notifications, so back up your journal first.</p>
+        <p><strong>Advertising ID.</strong> You can reset or delete your advertising ID in Android settings, usually under <strong>Privacy &gt; Ads</strong>. You may still see ads, but they may be less relevant to you.</p>
+        <h2 id="sharing">4. How we share information</h2>
+        <p>We do not sell personal information for money. We share information only:</p>
+        <ul><li>with the services in section 3, for the purposes described there;</li><li>when required by law, or to protect our rights, users or the public;</li><li>as part of a merger, acquisition or sale of assets, subject to this Policy.</li></ul>
+        <p>Some U.S. state laws may treat the use of identifiers for personalized advertising as a "sale", "sharing" or "targeted advertising". Section 7 explains how to opt out.</p>
+        <h2 id="legal-bases">5. Legal bases (EEA and UK)</h2>
+        <ul><li><strong>Consent:</strong> personalized advertising, related device storage and access, and the Android permissions you grant.</li><li><strong>Legitimate interests:</strong> security, fraud prevention, fault fixing and improving the App, where consent is not required.</li><li><strong>Contract:</strong> providing features you request and any subscription you buy.</li><li><strong>Legal obligation:</strong> records and disclosures the law requires.</li></ul>
+        <h2 id="retention-and-deletion">6. Data retention and deletion</h2>
+        <ul><li><strong>On your device:</strong> data stays until you delete it, clear the App's storage or uninstall the App. Once 500 notifications are stored, new ones replace the oldest.</li><li><strong>Exported files and Android backups:</strong> these remain until you delete them where they are stored.</li><li><strong>Analytics, advertising and crash data:</strong> kept for the periods set by us or the provider, and only as long as needed for the purposes above or required by law.</li></ul>
+        <p><strong>To request deletion</strong> of data linked to your device, email <strong>contact@tranquilmind.co</strong> with the subject "Calltrove data deletion". The App has no accounts, so please include your advertising ID to help us find your data. Do not send contacts, messages or journal files. We may need to direct some requests to the provider that holds the data.</p>
+        <h2 id="your-rights">7. Your rights</h2>
+        <p><strong>EEA and UK (GDPR).</strong> You may ask to access, correct, delete, restrict or transfer your personal data, object to its use, and withdraw consent at any time. You may also complain to your local data protection authority.</p>
+        <p><strong>California and other U.S. states.</strong> Depending on your state, you may ask to know about, access, correct or delete personal information, and opt out of its sale, sharing or use for targeted advertising. We will not discriminate against you for using these rights. To opt out, delete your advertising ID in Android settings and email us with the subject "Opt out".</p>
+        <p><strong>Other regions.</strong> You may have similar rights under local law, including Brazil's LGPD, Canada's PIPEDA and Vietnam's personal data protection law.</p>
+        <p>To use any of these rights, email <strong>contact@tranquilmind.co</strong>. We may ask for information to verify your request, and we will respond within the time the law requires.</p>
+        <h2 id="children">8. Children's privacy</h2>
+        <p>The App is intended for people aged <strong>18 and over</strong> and is not directed to children. We do not knowingly collect personal information from children under 13, or under the higher age that applies in your country. If you believe a child has provided information through the App, contact us and we will take steps to delete it.</p>
+        <h2 id="international-transfers">9. International data transfers</h2>
+        <p>Our providers may process information outside your country, including in the United States. Where required, transfers rely on safeguards such as standard contractual clauses.</p>
+        <h2 id="security">10. Data security</h2>
+        <p>Information sent to our providers is encrypted in transit. Data on your device is protected by Android's app storage and your device security, so we recommend using a screen lock. No method of storage or transmission is completely secure.</p>
+        <h2 id="other-peoples-information">11. Other people's information</h2>
+        <p>Your contacts, journal and notifications may contain information about other people. Please respect their privacy, especially when you export or share a file.</p>
+        <h2 id="changes">12. Changes to this Policy</h2>
+        <p>We may update this Policy. We will post changes on this page with a new date and provide further notice, or ask for consent, where the law requires it.</p>
+        <h2 id="contact">13. Contact us</h2>
+        <p>Tranquil Mind Technology JSC<br>No. 3, Alley 98, Vu Trong Phung Street, Thanh Xuan Ward, Hanoi City, Vietnam<br>Email: <strong>contact@tranquilmind.co</strong></p>
+        <p>© 2026 Tranquil Mind Technology JSC (@Tranquil Mind Technology JSC). All rights reserved.</p>
     </article>
 </main>
 
