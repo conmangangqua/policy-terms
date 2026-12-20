@@ -283,7 +283,7 @@
         <div class="nav-meta">
             <span>Privacy Policy</span>
             <span>·</span>
-            <span>December 18, 2026</span>
+            <span>December 20, 2026</span>
         </div>
     </div>
 </header>
@@ -295,16 +295,14 @@
         <ol>
             <li><a href="#information-we-collect">1. Information we collect</a></li>
             <li><a href="#how-we-use-information">2. How we use information</a></li>
-            <li><a href="#third-party-services">3. Third-party services</a></li>
-            <li><a href="#sharing-and-processors">4. How we share information</a></li>
-            <li><a href="#legal-bases">5. Legal bases (EEA / UK — GDPR)</a></li>
-            <li><a href="#retention">6. Data retention</a></li>
-            <li><a href="#your-rights">7. Your rights</a></li>
-            <li><a href="#children">8. Children&#x27;s privacy &amp; Child Safety Standards</a></li>
-            <li><a href="#international-transfers">9. International data transfers</a></li>
-            <li><a href="#security">10. Data security</a></li>
-            <li><a href="#changes">11. Changes to this Policy</a></li>
-            <li><a href="#contact">12. Contact us</a></li>
+            <li><a href="#sharing-and-processors">3. Sharing and processors</a></li>
+            <li><a href="#retention">4. Retention</a></li>
+            <li><a href="#your-rights">5. Your rights</a></li>
+            <li><a href="#children">6. Children</a></li>
+            <li><a href="#security">7. Security</a></li>
+            <li><a href="#international-transfers">8. International transfers</a></li>
+            <li><a href="#changes">9. Changes</a></li>
+            <li><a href="#contact">10. Contact</a></li>
         </ol>
     </aside>
 
@@ -314,71 +312,40 @@
 
         <div class="meta">
             <span><strong>App:</strong> Lingozap</span>
-            <span><strong>Effective:</strong> December 18, 2026</span>
-            <span><strong>Last Updated:</strong> December 18, 2026</span>
+            <span><strong>Effective:</strong> December 20, 2026</span>
+            <span><strong>Last Updated:</strong> December 20, 2026</span>
         </div>
 
-        <p>Lingozap ("the App", "we", "us", "our"), operated by Tranquil Mind Technology JSC, respects your privacy. This Privacy Policy explains what information we collect, how we use and share it, and the choices and rights you have. By using the App, you agree to this Policy.</p>
-        <p>Lingozap is an AI speaking tutor for practising English, Spanish, Portuguese, French and German through chat, pronunciation drills, role-play, job-interview practice and IELTS preparation. You do not need to create an account to use it, and the App contains no advertising and no in-app purchases.</p>
+        <p>Lingozap ("the App", "we", "us") is published by <strong>Tranquil Mind Technology JSC</strong>. This policy explains what data the App handles, why, and the choices you have. Contact: contact@tranquilmind.co</p>
         <h2 id="information-we-collect">1. Information we collect</h2>
-        <p>We collect only the information described below. Everything else you do in the App stays on your device.</p>
-        <h3>1.1 Information you provide</h3>
-        <ul><li><strong>Messages and practice text.</strong> Text you type, or speak and have converted to text, in the AI tutor chat, role-play, job-interview practice and AI grammar or reading explanations. This includes your interview answers.</li><li><strong>CV text (optional).</strong> If you choose to paste a CV for job-interview practice, that text is sent with your request. Please leave out details you don't want to share, such as your phone number or home address.</li><li><strong>Learning settings.</strong> Your native language, your level and the language you are learning are sent with each request so replies match your needs.</li><li><strong>Reports.</strong> If you report an inappropriate AI reply, we receive the type of feature, the reason and the reported reply text.</li></ul>
-        <p>This information is sent to our AI service (see Section 3) to generate tutor replies, interview questions, feedback and explanations.</p>
-        <h3>1.2 Information collected automatically</h3>
-        <ul><li><strong>App-generated device identifier.</strong> A random identifier created by the App and stored on your device. It is sent with each AI request so our service can apply per-device usage limits and prevent abuse. It is not linked to your name or phone number.</li><li><strong>Device and advertising identifiers.</strong> Firebase identifiers (such as the Firebase installation ID) and, where available on your device, the Android advertising ID. They are used for analytics only, not for advertising.</li><li><strong>App activity.</strong> How you use the App: screens viewed, features used, session length and similar usage events, collected through Firebase Analytics.</li><li><strong>Approximate location.</strong> A coarse location (country or city level) that Firebase Analytics derives from your IP address. The App does not request GPS or precise location.</li><li><strong>Crash logs and diagnostics.</strong> Crash reports, stack traces, device model, operating-system version, app version and performance information, collected through Firebase Crashlytics.</li></ul>
-        <h3>1.3 Voice input</h3>
-        <p>When you tap the microphone, your speech is converted to text by your device's built-in speech-recognition service. Depending on your device, that provider (for example Google) may process the audio under its own privacy policy. <strong>The App does not record, store or upload audio itself.</strong> Only the resulting text is used, and it is sent to our AI service as described in 1.1 when it is part of a tutor or interview turn. Read-aloud audio is produced by your device's text-to-speech engine.</p>
-        <h3>1.4 Stored only on your device</h3>
-        <p>Your learning progress, XP and daily missions, spaced-repetition flashcards, mistakes notebook, weak words, chat and role-play history, reminder settings and preferences are stored locally on your device. The App does not upload them. They are deleted when you clear the App's data or uninstall it.</p>
-        <h3>1.5 Permissions</h3>
-        <ul><li><strong>Microphone (<code>RECORD_AUDIO</code>).</strong> Requested only when you first tap the mic, for speaking practice. Optional.</li><li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>).</strong> These deliver the daily study reminders you set and re-schedule them after a restart. Optional.</li><li><strong>Internet (<code>INTERNET</code>).</strong> Used to reach the AI service, Firebase and app-update checks.</li></ul>
-        <p>You can revoke the microphone and notification permissions at any time in your device settings.</p>
+        <p><strong>Information you provide</strong></p>
+        <ul><li><strong>Messages and practice text</strong> you type or speak (via speech-to-text) in the AI tutor, role-play, and job-interview practice, and an optional CV text you paste. These are sent to our AI service (the <code>english-ai</code> Worker, hosted on Cloudflare Workers AI) to generate tutor replies, interview questions and answer grading.</li><li><strong>Your native language and English level</strong>, sent together with each request so replies fit you.</li><li><strong>Voice input:</strong> when you tap the microphone, speech is converted to text by the speech recognition service of your device (Android <code>speech_to_text</code>). We do not store audio recordings; only the resulting text is used.</li></ul>
+        <p><strong>Information collected automatically</strong></p>
+        <ul><li><strong>A random device identifier</strong> (generated by the App and stored locally, key <code>english_ai_device_id</code>) sent to our AI service so it can apply per-device usage limits.</li><li><strong>Reports</strong> you submit about inappropriate AI output (kind, reason and the result text).</li><li><strong>Diagnostics and usage analytics</strong> via Firebase Analytics and Firebase Crashlytics (crash logs, device and app-version information), and <strong>Firebase Remote Config</strong> for app configuration.</li></ul>
+        <p><strong>Stored only on your device</strong></p>
+        <ul><li>Learning progress, spaced-repetition data, mistakes, weak words, role-play history, reminder settings and preferences (SharedPreferences / Hive). This data is not uploaded by the App.</li></ul>
+        <p><strong>Advertising and attribution (added December 2026)</strong></p>
+        <ul><li><strong>Advertising SDKs:</strong> the App shows ads through Google AdMob (Google Mobile Ads SDK) with ad mediation through AppLovin MAX and partner ad networks (Meta Audience Network, Pangle, Mintegral, Unity Ads). These partners may read your <strong>advertising identifier</strong> (Google Advertising ID on Android) and device and app-usage information (for example ad requests, ad interactions, IP address, device model, OS version, country and language) to select and measure ads.</li><li><strong>Attribution SDK:</strong> the App uses Adjust to measure installs, in-app events and ad revenue. Adjust receives device identifiers (including the advertising identifier where available), app version, install and event data, and ad-revenue events.</li><li><strong>Consent:</strong> where required (for example in the EEA, UK and Switzerland), a consent form (Google UMP / IAB TCF) is shown before personalised ads are served. You can change your choice at any time from the consent settings in the App or in your device settings (for Android, "Ads" settings in Google Settings). Where you decline, ads are shown in non-personalised form.</li></ul>
+        <p><strong>Permissions the App declares (Android):</strong> <code>INTERNET</code>, <code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>RECORD_AUDIO</code>, <code>SCHEDULE_EXACT_ALARM</code></p>
+        <ul><li><code>INTERNET</code> — connect to the AI tutor service, Firebase services and app update checks.</li><li><code>POST_NOTIFICATIONS</code> — show your daily study reminders; you can decline or turn this off in system settings.</li><li><code>RECEIVE_BOOT_COMPLETED</code> — re-schedule your daily reminders after the device restarts.</li><li><code>RECORD_AUDIO</code> — requested only when you first tap the microphone, to let you speak English and have your speech converted to text for pronunciation, tutor chat and interview practice. Audio is not saved by the App.</li><li><code>SCHEDULE_EXACT_ALARM</code> — deliver the study reminder at the time you choose.</li></ul>
         <h2 id="how-we-use-information">2. How we use information</h2>
-        <ul><li>To provide and operate the App's features: AI tutor replies, interview questions and grading, explanations, role-play feedback.</li><li>To apply usage limits, prevent abuse, and keep AI output safe. This includes filtering inappropriate content and handling your reports.</li><li>To understand how the App is used, fix crashes and improve features (analytics and diagnostics).</li><li>To deliver remote configuration, such as the address of the AI service, and to tell you when an App update is available.</li><li>To schedule the local study reminders you turn on.</li><li>To comply with legal obligations and enforce our Terms of Service.</li></ul>
-        <p>We do not use your data to show advertising, and we do not use your data for automated decisions that have legal or similarly significant effects on you.</p>
-        <h2 id="third-party-services">3. Third-party services</h2>
-        <p>We use the following service providers. They process data on our behalf and under their own privacy policies.</p>
-        <div class="table-wrap"><table><thead><tr><th>Provider</th><th>Purpose</th><th>Data involved</th><th>Policy</th></tr></thead><tbody><tr><td>Google Firebase Analytics</td><td>Usage analytics</td><td>App activity, device/advertising identifiers, approximate location (from IP)</td><td>https://firebase.google.com/support/privacy</td></tr><tr><td>Google Firebase Crashlytics</td><td>Crash reporting and diagnostics</td><td>Crash logs, diagnostics, device information, installation identifiers</td><td>https://firebase.google.com/support/privacy</td></tr><tr><td>Google Firebase Remote Config</td><td>App configuration</td><td>Installation identifiers, app version</td><td>https://firebase.google.com/support/privacy</td></tr><tr><td>Cloudflare (Workers and Workers AI)</td><td>Hosts our AI service and runs the AI models that generate replies</td><td>Messages, interview answers, optional CV text, learning settings, reports, app-generated device identifier, IP address</td><td>https://www.cloudflare.com/privacypolicy/</td></tr><tr><td>Your device's speech-recognition and text-to-speech provider (e.g. Google)</td><td>Converts your speech to text and reads text aloud</td><td>Voice input, processed by the provider</td><td>Your device provider's policy (e.g. https://policies.google.com/privacy)</td></tr><tr><td>Google Play / Apple App Store</td><td>App-update availability checks</td><td>App identifier and version</td><td>https://policies.google.com/privacy · https://www.apple.com/legal/privacy/</td></tr></tbody></table></div>
-        <p><strong>Advertising ID.</strong> The App has no advertising SDK. Firebase Analytics may read your device's advertising ID for analytics. You can reset it or delete it at any time: on Android, go to Settings → Privacy → Ads (or Settings → Google → Ads, depending on your device).</p>
-        <h2 id="sharing-and-processors">4. How we share information</h2>
-        <ul><li><strong>We do not sell your personal information</strong>, and we do not "share" it for cross-context behavioural advertising (as those terms are defined under U.S. state privacy laws).</li><li>We disclose information only to the service providers listed in Section 3, so they can operate the App for us.</li><li>We may disclose information if the law requires it, to respond to valid legal process, or to protect the rights, safety and security of our users, the public or us. This includes reporting child sexual abuse material to the authorities (see Section 8).</li><li>If we are involved in a merger, acquisition or sale of assets, information may be transferred as part of that transaction, subject to this Policy.</li></ul>
-        <h2 id="legal-bases">5. Legal bases (EEA / UK — GDPR)</h2>
-        <ul><li><strong>Performance of a contract.</strong> We process the text you send to the AI service, and your learning settings, to provide the features you request.</li><li><strong>Legitimate interests.</strong> We rely on this for usage limits and abuse prevention, content safety, crash diagnostics, analytics to improve the App, and security.</li><li><strong>Consent.</strong> We rely on consent where the law requires it, for example the microphone and notification permissions. You can withdraw consent at any time in your device settings.</li><li><strong>Legal obligation.</strong> We rely on this where we must keep or disclose data by law.</li></ul>
-        <h2 id="retention">6. Data retention</h2>
-        <ul><li><strong>On-device data</strong> stays until you clear the App's data or uninstall the App.</li><li><strong>AI requests.</strong> Text you send is processed to return a reply. The App sends only the last few conversation turns as context, and our AI service does not build a user profile. Operational logs and reports are kept only as long as needed for security, abuse prevention and quality, and then deleted.</li><li><strong>Analytics and diagnostics</strong> are kept according to Firebase's retention settings: Google Analytics event data for up to 14 months, and Crashlytics crash data for up to 90 days.</li></ul>
-        <h2 id="your-rights">7. Your rights</h2>
-        <p>Wherever you live, you can ask us about the data we hold and how to delete it.</p>
-        <ul><li><strong>EEA / UK (GDPR / UK GDPR).</strong> You can access, correct, delete or port your data, and object to or restrict its processing. You can withdraw consent at any time, and complain to your local data-protection authority.</li><li><strong>California and other U.S. states (CCPA/CPRA and similar laws).</strong> You have the right to know what data we collect, and to delete or correct it. You can opt out of the sale or sharing of personal information and of targeted advertising; we do neither. We will not discriminate against you for using these rights.</li><li><strong>Other regions (including Brazil's LGPD, Canada's PIPEDA and Vietnam's Personal Data Protection Decree 13/2023).</strong> You have the rights those laws provide.</li></ul>
-        <p><strong>How to make a request:</strong> email <strong>contact@tranquilmind.co</strong>. Because the App has no accounts, we cannot identify your data by name. Please include:</p>
-        <ul><li>the App's device identifier, if you can find it,</li><li>your device model, and</li><li>the approximate dates you used the AI features.</li></ul>
-        <p>This helps us locate the data linked to your device. We will respond within the time limits the law sets. You can also delete all on-device data at any time by clearing the App's storage or uninstalling it.</p>
-        <h2 id="children">8. Children's privacy &amp; Child Safety Standards</h2>
-        <h3>8.1 Children's privacy</h3>
-        <p>Lingozap is intended for users aged <strong>13 and over</strong>. It is not directed to children under 13. In the EEA/UK, users below the local age of digital consent (up to 16) need permission from a parent or guardian. We do not knowingly collect personal information from children under 13. If you believe a child has given us personal information, contact contact@tranquilmind.co and we will delete it.</p>
-        <h3 id="child-safety">8.2 Child Safety Standards</h3>
-        <p>These are the Child Safety Standards for <strong>Lingozap</strong>, published by <strong>Tranquil Mind Technology JSC</strong>.</p>
-        <p><strong>Zero tolerance for CSAE.</strong> We have zero tolerance for child sexual abuse and exploitation (CSAE) and child sexual abuse material (CSAM) in any form. This covers images, video, audio and text, and it covers AI-generated content. Prohibited conduct includes:</p>
-        <ul><li>any sexualisation of minors;</li><li>grooming, sextortion, solicitation or trafficking of minors;</li><li>any attempt to create, request, share or promote such material.</li></ul>
-        <p>These rules apply to everything users send to the App's AI tutor <strong>and</strong> to everything the AI generates.</p>
-        <p><strong>How we prevent it</strong></p>
-        <ul><li>Lingozap has <strong>no user-to-user communication</strong>. Users talk only with an AI tutor, and they cannot message, find or share content with other users.</li><li>Every AI request passes through our server-side AI service. That service applies content filtering, blocks sexual and other 18+ content, and refuses requests that sexualise or endanger minors.</li><li>The App is intended for learners aged 13 and over and is designed for language practice only.</li></ul>
-        <p><strong>How you can report</strong></p>
-        <ul><li><strong>In the app:</strong> use the <strong>report</strong> option on any AI reply (tutor chat, interview feedback, grammar or reading explanations) to flag it as inappropriate. The report is sent to us.</li><li><strong>By email:</strong> write to our child-safety contact, below.</li></ul>
-        <p><strong>How we respond.</strong> When we receive a report or learn of a possible violation, we review it promptly. We may:</p>
-        <ul><li>strengthen our content filters,</li><li>block the device identifier involved from the AI service, and</li><li>preserve relevant information as the law requires.</li></ul>
-        <p>We report apparent child sexual abuse material to the <strong>National Center for Missing &amp; Exploited Children (NCMEC)</strong> and/or the competent local authorities, as applicable law requires.</p>
-        <p><strong>Compliance.</strong> We comply with applicable child-safety laws and with the Google Play Child Safety Standards policy.</p>
-        <p><strong>Child-safety point of contact:</strong> contact@tranquilmind.co (Tranquil Mind Technology JSC). This contact can speak to our CSAM prevention practices and compliance.</p>
-        <h2 id="international-transfers">9. International data transfers</h2>
-        <p>Our service providers (Google and Cloudflare) may process data in countries other than yours, including the United States. Where the law requires it, we rely on appropriate safeguards for these transfers, such as the European Commission's Standard Contractual Clauses.</p>
-        <h2 id="security">10. Data security</h2>
-        <p>All data the App sends to our AI service and to Firebase is encrypted in transit (HTTPS/TLS). The App contains no AI model keys, and AI requests go through our own server. We take reasonable technical and organisational measures to protect information. However, no method of transmission or storage is 100% secure.</p>
-        <h2 id="changes">11. Changes to this Policy</h2>
-        <p>We may update this Policy from time to time. We will post material changes on this page with a new "Last updated" date. If you keep using the App after a change, you accept the updated Policy.</p>
-        <h2 id="contact">12. Contact us</h2>
-        <p>Tranquil Mind Technology JSC<br>No. 3, Alley 98, Vu Trong Phung Street, Thanh Xuan Ward, Hanoi City, Vietnam<br>Email: <strong>contact@tranquilmind.co</strong></p>
-        <p>© 2026 Tranquil Mind Technology JSC (@Tranquil Mind Technology JSC). All rights reserved.</p>
+        <ul><li>To provide AI tutoring, interview practice, grading and learning features.</li><li>To apply usage limits, prevent abuse and block inappropriate content.</li><li>To fix crashes, measure and improve the App, and deliver configuration.</li><li>To send local reminders you enable.</li><li>To show advertisements, select ads (personalised only where you consent), limit ad frequency, and measure installs, events and ad revenue through Adjust.</li></ul>
+        <h2 id="sharing-and-processors">3. Sharing and processors</h2>
+        <p>We do not sell your personal data. Data is processed by service providers acting for us: Google Firebase (Analytics, Crashlytics, Remote Config), Cloudflare (hosting the AI service and its AI models), and your device's speech recognition and text-to-speech provider. For advertising and attribution, data is shared with Google AdMob, AppLovin (MAX mediation), Meta Audience Network, Pangle, Mintegral, Unity Ads (ad networks, which act under their own privacy policies) and Adjust (attribution). These recipients may use data for their own purposes as described in their policies, subject to your consent choices above.</p>
+        <h2 id="retention">4. Retention</h2>
+        <p>Local data stays on your device until you clear it or uninstall the App. Request text sent to the AI service is processed to return a reply; the service keeps only the last few conversation turns supplied by the App for context. Firebase diagnostics are kept per Google's retention settings. To request deletion of data associated with your device identifier, email contact@tranquilmind.co.</p>
+        <h2 id="your-rights">5. Your rights</h2>
+        <p>Depending on where you live (including GDPR, UK GDPR, CCPA/CPRA, LGPD, PIPEDA), you may request access, correction, deletion, or restriction of your data, and withdraw consent. Email contact@tranquilmind.co. You can revoke microphone and notification permissions at any time in system settings. To opt out of personalised advertising, change your consent choice in the App's consent settings, or reset/limit the advertising identifier in your device settings.</p>
+        <h2 id="children">6. Children</h2>
+        <p>The App is not directed to children under 13 (or the minimum age in your country), and we do not knowingly collect their personal data. If you believe a child has provided data, contact us and we will delete it.</p>
+        <h2 id="security">7. Security</h2>
+        <p>Data is sent over HTTPS. No method of transmission or storage is completely secure.</p>
+        <h2 id="international-transfers">8. International transfers</h2>
+        <p>Our providers may process data outside your country. We rely on appropriate safeguards where required.</p>
+        <h2 id="changes">9. Changes</h2>
+        <p>We may update this policy; the date above shows the latest version.</p>
+        <h2 id="contact">10. Contact</h2>
+        <p>Tranquil Mind Technology JSC — contact@tranquilmind.co</p>
     </article>
 </main>
 
