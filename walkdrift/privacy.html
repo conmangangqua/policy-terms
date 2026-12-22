@@ -283,7 +283,7 @@
         <div class="nav-meta">
             <span>Privacy Policy</span>
             <span>·</span>
-            <span>2026-12-19</span>
+            <span>2026-12-22</span>
         </div>
     </div>
 </header>
@@ -299,7 +299,7 @@
             <li><a href="#how-we-share-information">4. How we share information</a></li>
             <li><a href="#legal-bases">5. Legal bases (EEA/UK — GDPR)</a></li>
             <li><a href="#data-retention">6. Data retention</a></li>
-            <li><a href="#your-rights">7. Your rights</a></li>
+            <li><a href="#your-rights">7. Your rights and choices</a></li>
             <li><a href="#childrens-privacy">8. Children&#x27;s privacy</a></li>
             <li><a href="#international-data-transfers">9. International data transfers</a></li>
             <li><a href="#data-security">10. Data security</a></li>
@@ -315,45 +315,59 @@
 
         <div class="meta">
             <span><strong>App:</strong> Walkdrift</span>
-            <span><strong>Effective:</strong> 2026-12-19</span>
-            <span><strong>Last Updated:</strong> 2026-12-19</span>
+            <span><strong>Effective:</strong> 2026-12-22</span>
+            <span><strong>Last Updated:</strong> 2026-12-22</span>
         </div>
 
         <p>Walkdrift ("the App", "we", "us", "our"), operated by Tranquil Mind Technology JSC, respects your privacy. This Privacy Policy explains what information we collect, how we use and share it, and the choices and rights you have. By using the App, you agree to this Policy.</p>
-        <p>Walkdrift is a step counter and walking tracker that counts your daily steps, tracks walking, running and biking activities, measures your walking cadence, and shows your progress, achievements, reports and a weekly challenge leaderboard with friends. Friends and invite codes are handled on your device and shared only when you choose to send an invite code through the Android share sheet. You do not need to create an account to use it.</p>
+        <p>Walkdrift is a step counter that also records runs and rides with GPS, keeps a weight log, and shows reports, badges and a weekly challenge. You do not need to create an account to use it.</p>
         <h2 id="information-we-collect">1. Information we collect</h2>
-        <p><strong>Data that stays on your device.</strong> Your step counts, daily goals, weight entries, profile details (such as height, gender and units), activity history, walking cadence (steps per minute), the friends you add for weekly challenges (names and the weekly step numbers you type in) and reminder settings are stored locally on your device. We do not receive this data on our servers, and there is no account or sign-in.</p>
-        <p><strong>Data that leaves your device.</strong> The third-party services listed in Section 3 automatically collect:</p>
-        <ul><li>Device and advertising identifiers (including the Google advertising ID), and device/app information such as model, OS version, language and app version.</li><li>IP-derived approximate location.</li><li>App activity and usage events (screens viewed, features used) for analytics.</li><li>Crash logs and diagnostics.</li><li>Purchase status, if you buy a subscription or one-time purchase through Google Play.</li><li>Ad interaction data (ads shown, clicked) and install attribution data.</li></ul>
-        <p><strong>Permissions the App may request.</strong> Each is requested only for the purpose described:</p>
-        <ul><li><code>ACTIVITY_RECOGNITION</code> — count your steps with the device's motion sensor.</li><li><code>ACCESS_FINE_LOCATION</code> and <code>ACCESS_COARSE_LOCATION</code> — record the route, distance and speed of a running or biking activity and show it on a map. Location is used only while you track an activity.</li><li><code>POST_NOTIFICATIONS</code> — show reminders and progress notifications.</li><li><code>SCHEDULE_EXACT_ALARM</code> — deliver reminders at the exact time you choose.</li><li><code>RECEIVE_BOOT_COMPLETED</code> — resume step counting and reminders after the device restarts.</li><li><code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_HEALTH</code> — keep step counting running reliably in the background.</li><li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> — load ads, configuration and map tiles, and send analytics.</li><li><code>com.google.android.gms.permission.AD_ID</code> — let advertising and attribution partners use the advertising ID.</li></ul>
+        <h3>Information stored on your device</h3>
+        <p>The App stores the following on your device. We do not receive it on our own servers:</p>
+        <ul><li>Step counts, goals, distance, calories and activity history, including recorded routes.</li><li>Profile details you enter, such as name, gender, height and weight.</li><li>Weight entries and your weight goal.</li><li>Friends you add to the weekly challenge: the names and weekly step numbers you type in.</li><li>Reminder settings and app preferences.</li></ul>
+        <p>If backup is turned on in your Android settings, your device may include app data in the backup saved to your own Google account. Google manages that backup under its own terms.</p>
+        <p>If you share a card, badge or invite, the content goes to the app or person you choose.</p>
+        <h3>Information that leaves your device</h3>
+        <p>The third-party services in Section 3 collect the following, automatically or when you use the related feature:</p>
+        <ul><li><strong>Device and other identifiers:</strong> the Google advertising ID, app instance identifiers, and device information such as model, operating system, language and app version.</li><li><strong>App activity:</strong> screens and features used, and ads shown or clicked.</li><li><strong>Approximate location:</strong> estimated from your IP address or, if you allow location access, from your device.</li><li><strong>Precise location:</strong> only if you allow location access. See "Location" below.</li><li><strong>Crash logs and diagnostics:</strong> error reports and performance information.</li><li><strong>Install attribution:</strong> which ad or link led to the installation.</li></ul>
+        <h3>Location</h3>
+        <p>Location access is optional. You can count steps without it.</p>
+        <ul><li>The App reads your location when you open the run or ride screen and while you record a session. It does not request background location access.</li><li>Your route is saved on your device.</li><li>When a session is saved, the coordinates of its start and end points are sent to your device's geocoding service, normally provided by Google, to find the place names.</li><li>Google Maps receives information about the map area you view.</li><li>While location access is allowed, the advertising and measurement services in Section 3 may also collect your location, including precise location, for advertising.</li></ul>
+        <p>You can remove location access at any time in your Android settings.</p>
+        <h3>Permissions</h3>
+        <div class="table-wrap"><table><thead><tr><th>Permission</th><th>Why the App uses it</th></tr></thead><tbody><tr><td>Physical activity (<code>ACTIVITY_RECOGNITION</code>)</td><td>Count steps with the device's step sensor</td></tr><tr><td>Location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>)</td><td>Record and map runs and rides, as described above</td></tr><tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>Show the step counter, reminders and progress messages</td></tr><tr><td>Exact alarms (<code>SCHEDULE_EXACT_ALARM</code>)</td><td>Deliver reminders at the time you choose</td></tr><tr><td>Run at startup (<code>RECEIVE_BOOT_COMPLETED</code>)</td><td>Resume counting and reminders after a restart</td></tr><tr><td>Foreground service (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_HEALTH</code>)</td><td>Keep counting steps while the App is closed</td></tr><tr><td>Network (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>Load maps, ads and settings, and send analytics and crash reports</td></tr><tr><td>Advertising ID (<code>AD_ID</code>)</td><td>Advertising, measurement and fraud prevention</td></tr></tbody></table></div>
         <h2 id="how-we-use-information">2. How we use information</h2>
-        <ul><li>Provide and operate the App, count steps and track your activities.</li><li>Show reports, achievements and reminders.</li><li>Show advertising and measure its performance.</li><li>Analyze usage and fix crashes to improve the App.</li><li>Keep the App secure and prevent fraud.</li><li>Process purchases and comply with legal obligations.</li></ul>
+        <ul><li>Provide the App's features, including step counting, activity maps, reports and reminders.</li><li>Show ads, including personalized ads where permitted, and measure their performance.</li><li>Understand how the App is used, fix crashes and improve it.</li><li>Detect and prevent fraud and invalid ad activity.</li><li>Meet legal obligations.</li></ul>
         <h2 id="third-party-services">3. Third-party services</h2>
-        <div class="table-wrap"><table><thead><tr><th>Service</th><th>Purpose</th><th>Policy</th></tr></thead><tbody><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config)</td><td>Usage analytics, crash reports, remote settings</td><td>https://policies.google.com/privacy</td></tr><tr><td>Google AdMob and ad mediation partners (Meta Audience Network, AppLovin, Unity Ads, ironSource, Pangle, Mintegral, Liftoff (Vungle), DT Exchange (Fyber), InMobi, Moloco, Chartboost)</td><td>Show and measure ads</td><td>https://policies.google.com/privacy and each partner's own policy</td></tr><tr><td>Adjust</td><td>Install attribution and ad measurement</td><td>https://www.adjust.com/terms/privacy-policy/</td></tr><tr><td>Facebook SDK (Meta)</td><td>Ad attribution and measurement</td><td>https://www.facebook.com/privacy/policy/</td></tr><tr><td>Google Maps</td><td>Display the map of your route</td><td>https://policies.google.com/privacy</td></tr><tr><td>Google Play Billing</td><td>Process subscriptions and purchases</td><td>https://policies.google.com/privacy</td></tr></tbody></table></div>
-        <p><strong>Ad consent.</strong> Where required (for example in the EEA and UK), we ask for your consent through a consent message before personalized ads are shown. You can change your choice in the App's settings when the option is available.</p>
-        <p><strong>Advertising ID.</strong> You can reset or delete your advertising ID, or opt out of ads personalization, in your Android settings (Settings → Privacy → Ads).</p>
+        <div class="table-wrap"><table><thead><tr><th>Service</th><th>Purpose</th><th>Privacy information</th></tr></thead><tbody><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config)</td><td>Usage analytics, crash reports, app settings</td><td>https://policies.google.com/privacy</td></tr><tr><td>Google AdMob</td><td>Show and measure ads</td><td>https://policies.google.com/privacy</td></tr><tr><td>Google Maps and geocoding</td><td>Show maps and find place names</td><td>https://policies.google.com/privacy</td></tr><tr><td>Meta (Audience Network, Facebook SDK)</td><td>Show ads, attribution and measurement</td><td>https://www.facebook.com/privacy/policy/</td></tr><tr><td>Adjust</td><td>Install attribution and ad measurement</td><td>https://www.adjust.com/terms/privacy-policy/</td></tr><tr><td>Ad mediation partners: AppLovin, Unity Ads, ironSource, Pangle, Mintegral, Liftoff (Vungle), DT Exchange (Digital Turbine), InMobi, Moloco, Chartboost</td><td>Show and measure ads</td><td>See each partner's own privacy policy</td></tr></tbody></table></div>
+        <p><strong>Ad consent.</strong> Where required, such as in the EEA and the UK, we show a consent message about personalized ads. To change your choice, clear the App's storage in your Android settings so the message can be shown again, or contact us. Clearing storage also deletes the steps, activities and other data saved in the App.</p>
+        <p><strong>Advertising ID.</strong> You can reset or delete your advertising ID in your Android settings, usually under Privacy &gt; Ads. The exact location depends on your device.</p>
         <h2 id="how-we-share-information">4. How we share information</h2>
-        <p>We do not sell your personal information for money. We share the data described in Section 1 with the third-party services above so they can provide their services, when required by law, or in a business transfer. Because some partners use identifiers for personalized advertising, this may be considered "sale" or "sharing" under certain U.S. state laws; you can opt out as described in Section 7.</p>
+        <p>We do not sell your personal information for money. We share the information described under "Information that leaves your device":</p>
+        <ul><li>with the services in Section 3, for the purposes listed there;</li><li>when the law requires it, or to protect rights and safety;</li><li>as part of a merger, acquisition or other business transfer.</li></ul>
+        <p>Some partners use identifiers and location for personalized advertising. Certain U.S. state laws may treat this as a "sale" or "sharing" of personal information. Section 7 explains how to opt out.</p>
         <h2 id="legal-bases">5. Legal bases (EEA/UK — GDPR)</h2>
-        <ul><li>Consent — personalized advertising and analytics where required.</li><li>Legitimate interests — core functionality, security and improving the App.</li><li>Contract and legal obligation — processing purchases and meeting legal duties.</li></ul>
+        <ul><li><strong>Consent:</strong> personalized advertising, location access, and analytics where consent is required.</li><li><strong>Legitimate interests:</strong> providing core features, security, fraud prevention and improving the App.</li><li><strong>Legal obligation:</strong> meeting our legal duties.</li></ul>
         <h2 id="data-retention">6. Data retention</h2>
-        <p>Data on your device stays there until you delete it or uninstall the App. Data held by our partners is kept only as long as needed for the purposes above or as required by law, according to each partner's retention periods. Crash and diagnostic data is kept for a limited period.</p>
-        <h2 id="your-rights">7. Your rights</h2>
-        <ul><li><strong>EEA/UK (GDPR):</strong> access, correct, delete, port, object, restrict, withdraw consent and complain to a data protection authority.</li><li><strong>U.S. states (CCPA/CPRA):</strong> know, delete, correct, opt out of sale/sharing and targeted advertising, and non-discrimination.</li><li><strong>Other regions (LGPD, PIPEDA and similar):</strong> the rights provided by your local law.</li></ul>
-        <p>Because the App has no accounts, please include your advertising ID or device details when you contact us at the address in Section 13 so we can locate the data. You can also delete all local data by clearing the App's storage or uninstalling it.</p>
+        <ul><li>Data on your device stays there until you delete it, clear the App's storage or uninstall the App. Copies in your Google account backup follow your Google backup settings.</li><li>Data held by the services in Section 3 is kept for the periods set by those services or by law.</li><li>Crash and diagnostic data is kept for a limited period.</li></ul>
+        <h2 id="your-rights">7. Your rights and choices</h2>
+        <p><strong>Delete your data.</strong> You can delete weight entries, activities and friends in the App. To delete everything stored on your device, clear the App's storage or uninstall it. To request deletion of data held by our service providers, email us at <strong>contact@tranquilmind.co</strong>.</p>
+        <p><strong>EEA/UK (GDPR).</strong> You may ask to access, correct, delete, transfer or restrict the use of your data, object to its use, withdraw consent, and complain to a data protection authority.</p>
+        <p><strong>U.S. states (including CCPA/CPRA).</strong> Depending on your state, you may ask to know, correct or delete your personal information, opt out of its sale or sharing and of targeted advertising, and limit the use of sensitive information such as precise location. We will not discriminate against you for using these rights. To opt out, delete your advertising ID, remove location access, or email us.</p>
+        <p><strong>Other regions.</strong> You have the rights provided by your local law, such as LGPD in Brazil and PIPEDA in Canada.</p>
+        <p>The App has no accounts, so please include your advertising ID and device model in your request to help us locate the data.</p>
         <h2 id="childrens-privacy">8. Children's privacy</h2>
-        <p>The App is intended for users aged 13 and over and is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided information, contact us and we will work with our partners to remove it.</p>
+        <p>The App is intended for people aged 13 and over, or the higher age of digital consent in your country. It is not directed to children under 13, and we do not knowingly collect their personal information. If you believe a child has provided information, contact us and we will take steps to have it deleted.</p>
         <h2 id="international-data-transfers">9. International data transfers</h2>
-        <p>Data may be processed in countries other than yours, including the United States. Where required, safeguards such as Standard Contractual Clauses are used.</p>
+        <p>Our service providers may process data outside your country, including in the United States. Where required, safeguards such as Standard Contractual Clauses are used.</p>
         <h2 id="data-security">10. Data security</h2>
-        <p>Data is sent over encrypted connections (HTTPS/TLS) and we take reasonable measures to protect it. No method of storage or transmission is 100% secure.</p>
+        <p>Information sent by the App is encrypted in transit using HTTPS/TLS. We take reasonable measures to protect information, but no method of storage or transmission is completely secure.</p>
         <h2 id="third-party-content">11. Third-party content</h2>
-        <p>Ads and links in the App lead to third-party content. We are not responsible for it; please review their policies.</p>
+        <p>Ads and links in the App may lead to third-party websites or apps. We are not responsible for their content or practices. Please review their policies.</p>
         <h2 id="changes-to-this-policy">12. Changes to this Policy</h2>
-        <p>We may update this Policy. Material changes are posted here with a new date. Continued use of the App means you accept the updated Policy.</p>
+        <p>We may update this Policy. We will post material changes on this page with a new date. Continued use of the App after an update means you accept the updated Policy.</p>
         <h2 id="contact-us">13. Contact us</h2>
-        <p>Tranquil Mind Technology JSC No. 3, Alley 98, Vu Trong Phung Street, Thanh Xuan Ward, Hanoi City, Vietnam Email: <strong>contact@tranquilmind.co</strong></p>
+        <p>Tranquil Mind Technology JSC<br>No. 3, Alley 98, Vu Trong Phung Street, Thanh Xuan Ward, Hanoi City, Vietnam<br>Email: <strong>contact@tranquilmind.co</strong></p>
         <p>© 2026 Tranquil Mind Technology JSC (@Tranquil Mind Technology JSC). All rights reserved.</p>
     </article>
 </main>
