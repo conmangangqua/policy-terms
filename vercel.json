@@ -4,7 +4,14 @@
   "trailingSlash": false,
   "redirects": [
     { "source": "/velora_drama/:path*", "destination": "/dramio/:path*", "permanent": true },
-    { "source": "/kairo/:path*", "destination": "/kairo-browser/:path*", "permanent": true }
+    { "source": "/kairo/:path*", "destination": "/kairo-browser/:path*", "permanent": true },
+    { "source": "/fancall/:path*", "destination": "/superstar-call/:path*", "permanent": true },
+    { "source": "/klipi/:path*", "destination": "/fast-fetch/:path*", "permanent": true },
+    { "source": "/fetchly/:path*", "destination": "/fetchly-downloader/:path*", "permanent": true },
+    { "source": "/veilo/:path*", "destination": "/veilo-browser/:path*", "permanent": true },
+    { "source": "/sonicclear/:path*", "destination": "/sonic-cleaner/:path*", "permanent": true },
+    { "source": "/wifi-password-map/:path*", "destination": "/wifi-key-map/:path*", "permanent": true },
+    { "source": "/bloomi/:path*", "destination": "/lumira-baby/:path*", "permanent": true }
   ],
   "headers": [
     {
