@@ -3,7 +3,8 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/velora_drama/:path*", "destination": "/dramio/:path*", "permanent": true }
+    { "source": "/velora_drama/:path*", "destination": "/dramio/:path*", "permanent": true },
+    { "source": "/kairo/:path*", "destination": "/kairo-browser/:path*", "permanent": true }
   ],
   "headers": [
     {
