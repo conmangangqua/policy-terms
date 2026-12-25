@@ -324,13 +324,14 @@
         <p><strong>Information you enter stays on your device.</strong> Loan names, amounts, interest rates, terms, payment records, saved comparisons and app settings are stored locally in the App. We do not upload them to our servers. When you choose to export or share a backup file or a report, the file goes only to the destination you pick.</p>
         <p><strong>Information collected automatically</strong> through Google Firebase:</p>
         <ul><li>App activity, such as app opens, screen usage, in-app events and, if you use the uninstall feedback screen, the reason you select.</li><li>Device information, such as device model, operating system, language, app version and country or approximate region derived from your IP address.</li><li>Identifiers, such as an app instance ID and, where Android makes it available, the advertising ID.</li><li>Crash logs and diagnostics.</li></ul>
-        <p><strong>Permissions</strong></p>
-        <ul><li><strong>Notifications</strong> (POST_NOTIFICATIONS): to send payment reminders and other local notifications. You can turn this off at any time in Android settings.</li><li>Internet and network state: for app configuration, update checks, analytics and crash reporting.</li><li>Run at startup: to restore your scheduled reminders after the device restarts.</li></ul>
+        <p><strong>Purchases:</strong> if you buy a plan inside the App, the payment is processed by Google Play under Google's terms. We receive the purchase status from Google Play and do not receive your payment card details.</p>
         <p>The App does not ask for access to your location, camera, microphone, contacts or photos, and it does not read your bank accounts or SMS messages.</p>
+        <p><strong>Permissions the App declares (Android):</strong> <code>INTERNET</code>, <code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code></p>
+        <ul><li><code>INTERNET</code>: to load app configuration, check for new versions, and send analytics and crash reports to Google Firebase.</li><li><code>POST_NOTIFICATIONS</code>: to send payment reminders and other local notifications. You can turn this off at any time in Android settings.</li><li><code>RECEIVE_BOOT_COMPLETED</code>: to restore your scheduled reminders after the device restarts.</li></ul>
         <h2 id="how-we-use-information">2. How we use information</h2>
         <p>We use this information to run the App and its reminders, understand which features are used, find and fix crashes, improve the App, configure features remotely, check for new versions, prevent abuse and comply with the law.</p>
         <h2 id="third-party-services">3. Third-party services</h2>
-        <div class="table-wrap"><table><thead><tr><th>Service</th><th>Purpose</th><th>Policy</th></tr></thead><tbody><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config)</td><td>Usage statistics, crash reports, app configuration</td><td>https://firebase.google.com/support/privacy</td></tr><tr><td>Google Play services</td><td>App distribution and update checks</td><td>https://policies.google.com/privacy</td></tr></tbody></table></div>
+        <div class="table-wrap"><table><thead><tr><th>Service</th><th>Purpose</th><th>Policy</th></tr></thead><tbody><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config)</td><td>Usage statistics, crash reports, app configuration</td><td>https://firebase.google.com/support/privacy</td></tr><tr><td>Google Play services</td><td>App distribution and update checks</td><td>https://policies.google.com/privacy</td></tr><tr><td>Google Play Billing (in-app purchases)</td><td>Processing of plan purchases</td><td>https://policies.google.com/privacy</td></tr></tbody></table></div>
         <h2 id="how-we-share-information">4. How we share information</h2>
         <p>We do not sell your personal information. Information is shared only with the service providers above, when required by law, or as part of a business transfer such as a merger or acquisition.</p>
         <h2 id="legal-bases">5. Legal bases (EEA/UK)</h2>
@@ -344,7 +345,7 @@
         <h2 id="international-data-transfers">9. International data transfers</h2>
         <p>Data processed by our service providers may be handled outside your country, including in the United States, with safeguards required by applicable law.</p>
         <h2 id="data-security">10. Data security</h2>
-        <p>Data sent by the App is encrypted in transit. We take reasonable measures to protect information, but no method of storage or transmission is completely secure.</p>
+        <p>Data sent to Google Firebase and Google Play is transmitted over encrypted connections. We take reasonable measures to protect information, but no method of storage or transmission is completely secure.</p>
         <h2 id="changes-to-this-policy">11. Changes to this Policy</h2>
         <p>We may update this Policy. Changes are posted on this page with a new date.</p>
         <h2 id="contact-us">12. Contact us</h2>
