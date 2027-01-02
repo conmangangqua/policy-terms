@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0ea5e9">
+    <meta name="description" content="Privacy Policy for Lunaduet — how we collect, use, and protect your data.">
+    <title>Privacy Policy — Lunaduet</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --bg-elev: #f8fafc;
+            --bg-card: #ffffff;
+            --border: #e2e8f0;
+            --text: #0f172a;
+            --text-muted: #475569;
+            --text-soft: #64748b;
+            --accent: #0ea5e9;
+            --accent-hover: #0284c7;
+            --accent-soft: #e0f2fe;
+            --radius: 14px;
+            --radius-sm: 8px;
+            --shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px -8px rgba(15,23,42,.08);
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0b1220;
+                --bg-elev: #111a2e;
+                --bg-card: #131d36;
+                --border: #1f2a44;
+                --text: #e2e8f0;
+                --text-muted: #94a3b8;
+                --text-soft: #64748b;
+                --accent: #38bdf8;
+                --accent-hover: #7dd3fc;
+                --accent-soft: #0c2540;
+                --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -8px rgba(0,0,0,.5);
+            }
+        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: color .2s ease, border-color .2s ease;
+        }
+        a:hover { color: var(--accent-hover); border-bottom-color: var(--accent-hover); }
+        a:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+        header.site {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: saturate(180%) blur(14px);
+            -webkit-backdrop-filter: saturate(180%) blur(14px);
+            background: color-mix(in srgb, var(--bg) 80%, transparent);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 14px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 15px;
+            color: var(--text);
+            border-bottom: none;
+        }
+        .brand .dot {
+            width: 28px; height: 28px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--accent), #6366f1);
+            display: grid; place-items: center;
+            color: #fff; font-size: 14px;
+            box-shadow: 0 4px 12px -4px var(--accent);
+        }
+        .nav-meta {
+            font-size: 13px;
+            color: var(--text-soft);
+            display: flex; gap: 14px;
+        }
+        main.shell {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+        @media (min-width: 960px) {
+            main.shell { grid-template-columns: 240px 1fr; }
+        }
+        aside.toc {
+            position: sticky;
+            top: 84px;
+            align-self: start;
+            max-height: calc(100vh - 100px);
+            overflow-y: auto;
+            font-size: 13.5px;
+            display: none;
+        }
+        @media (min-width: 960px) { aside.toc { display: block; } }
+        aside.toc strong {
+            display: block;
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            font-size: 11px;
+            color: var(--text-soft);
+            margin-bottom: 10px;
+        }
+        aside.toc ol {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        aside.toc a {
+            display: block;
+            padding: 6px 10px;
+            border-radius: var(--radius-sm);
+            color: var(--text-muted);
+            border-bottom: none;
+            line-height: 1.4;
+        }
+        aside.toc a:hover {
+            background: var(--bg-elev);
+            color: var(--text);
+        }
+        article {
+            max-width: 72ch;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 40px 36px;
+            box-shadow: var(--shadow);
+        }
+        @media (max-width: 600px) { article { padding: 28px 20px; } }
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 11px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+            border-radius: 999px;
+            margin-bottom: 14px;
+        }
+        h1 {
+            font-size: clamp(28px, 4vw, 36px);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin: 0 0 12px;
+            line-height: 1.2;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin: 38px 0 12px;
+            padding-top: 12px;
+            border-top: 1px solid var(--border);
+            scroll-margin-top: 88px;
+        }
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text);
+            margin: 22px 0 8px;
+        }
+        p { margin: 0 0 14px; color: var(--text-muted); }
+        article p strong, article li strong { color: var(--text); font-weight: 600; }
+        ul {
+            margin: 0 0 14px;
+            padding-left: 22px;
+            color: var(--text-muted);
+        }
+        ul li { margin-bottom: 6px; }
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 18px;
+            font-size: 13.5px;
+            color: var(--text-soft);
+            padding: 12px 16px;
+            background: var(--bg-elev);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            margin-bottom: 28px;
+        }
+        .meta span strong { color: var(--text); font-weight: 600; }
+        .footer-block {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            font-size: 13.5px;
+            color: var(--text-soft);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0 0 20px;
+            font-size: 14px;
+        }
+        thead th {
+            text-align: left;
+            font-weight: 600;
+            color: var(--text);
+            background: var(--bg-elev);
+            padding: 10px 12px;
+            border-bottom: 1px solid var(--border);
+        }
+        tbody td {
+            padding: 10px 12px;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-muted);
+            vertical-align: top;
+        }
+        tbody tr:last-child td { border-bottom: none; }
+        .table-wrap {
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            overflow-x: auto;
+            margin-bottom: 20px;
+        }
+        .table-wrap table { margin: 0; }
+        .callout {
+            background: var(--bg-elev);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: var(--radius-sm);
+            padding: 12px 16px;
+            margin: 0 0 16px;
+            color: var(--text-muted);
+        }
+        .callout strong { color: var(--text); }
+        @media print {
+            header.site, aside.toc { display: none; }
+            main.shell { display: block; padding: 0; }
+            article { box-shadow: none; border: none; padding: 0; max-width: 100%; }
+            h2 { page-break-after: avoid; }
+            a { color: var(--text); }
+        }
+    </style>
+</head>
+<body>
+
+<header class="site">
+    <div class="nav">
+        <a href="#top" class="brand"><span class="dot">P</span>Lunaduet</a>
+        <div class="nav-meta">
+            <span>Privacy Policy</span>
+            <span>·</span>
+            <span>2027-01-02</span>
+        </div>
+    </div>
+</header>
+
+<main class="shell" id="top">
+
+    <aside class="toc" aria-label="Table of contents">
+        <strong>On this page</strong>
+        <ol>
+            <li><a href="#information-we-handle">1. Information we handle</a></li>
+            <li><a href="#permissions">2. Permissions</a></li>
+            <li><a href="#how-we-use-information">3. How we use information</a></li>
+            <li><a href="#third-party-services">4. Third-party services</a></li>
+            <li><a href="#how-we-share-information">5. How we share information</a></li>
+            <li><a href="#legal-bases">6. Legal bases (EEA/UK)</a></li>
+            <li><a href="#data-retention-and-deletion">7. Data retention and deletion</a></li>
+            <li><a href="#your-rights">8. Your rights</a></li>
+            <li><a href="#childrens-privacy">9. Children&#x27;s privacy</a></li>
+            <li><a href="#international-transfers-and-security">10. International transfers and security</a></li>
+            <li><a href="#changes-to-this-policy">11. Changes to this Policy</a></li>
+            <li><a href="#contact-us">12. Contact us</a></li>
+        </ol>
+    </aside>
+
+    <article>
+        <span class="eyebrow">Legal · Privacy</span>
+        <h1>Privacy Policy</h1>
+
+        <div class="meta">
+            <span><strong>App:</strong> Lunaduet</span>
+            <span><strong>Effective:</strong> 2027-01-02</span>
+            <span><strong>Last Updated:</strong> 2027-01-02</span>
+        </div>
+
+        <p>Lunaduet ("the App", "we", "us", "our"), operated by Tranquil Mind Technology JSC, respects your privacy. This Privacy Policy explains what information the App handles, how it is used and shared, and the choices you have.</p>
+        <p>Lunaduet is an entertainment app: couple quizzes, camera filter games and a moon-phase match calculated from two birth dates. You do not need an account to use it.</p>
+        <h2 id="information-we-handle">1. Information we handle</h2>
+        <p><strong>Stays on your device (we do not receive it):</strong></p>
+        <ul><li>The birth dates you enter and your quiz answers, used to calculate results.</li><li>Photos and videos you record in the App, and the clips saved in your library.</li><li>Camera frames analysed to place filter effects. Face and hand detection runs on your device.</li><li>Your language and other settings.</li></ul>
+        <p><strong>Collected automatically through Google Firebase and Google ML Kit:</strong></p>
+        <ul><li>An app instance identifier and device information (model, operating system, language, country derived from IP address).</li><li>App activity such as screens opened and features used.</li><li>Crash logs and diagnostics, and performance metrics of the on-device detection library.</li></ul>
+        <p>If you send us feedback by email, we receive your email address and the message you write.</p>
+        <p>A photo or video leaves your device only when you choose to share it; it is then handled by the app you share it with.</p>
+        <h2 id="permissions">2. Permissions</h2>
+        <ul><li><strong>Camera (<code>CAMERA</code>)</strong> — to show the filter games and record photos or videos.</li><li><strong>Microphone (record audio) (<code>RECORD_AUDIO</code>)</strong> — to record sound together with your video.</li><li><strong>Notifications (<code>POST_NOTIFICATIONS</code>)</strong> — to show reminders from the App.</li><li><strong>Alarms and reminders (exact alarm) (<code>SCHEDULE_EXACT_ALARM</code>)</strong> — to deliver a scheduled reminder at the set time.</li><li><strong>Vibration</strong> — haptic feedback.</li><li><strong>Internet</strong> — remote configuration, analytics, crash reporting and update checks.</li></ul>
+        <p>You can refuse or withdraw camera, microphone and notification permissions in your device settings. Features that need them will not work without them.</p>
+        <h2 id="how-we-use-information">3. How we use information</h2>
+        <p>To provide and operate the App, understand which features are used, fix crashes, improve quality, answer your messages, and comply with law.</p>
+        <h2 id="third-party-services">4. Third-party services</h2>
+        <div class="table-wrap"><table><thead><tr><th>Service</th><th>Purpose</th><th>Policy</th></tr></thead><tbody><tr><td>Google Analytics for Firebase</td><td>Usage statistics</td><td>https://policies.google.com/privacy</td></tr><tr><td>Firebase Crashlytics</td><td>Crash reports</td><td>https://firebase.google.com/support/privacy</td></tr><tr><td>Firebase Remote Config</td><td>App configuration</td><td>https://firebase.google.com/support/privacy</td></tr><tr><td>Google ML Kit and MediaPipe</td><td>On-device face and hand detection</td><td>https://developers.google.com/ml-kit/terms</td></tr><tr><td>Google Play services</td><td>App distribution and update checks</td><td>https://policies.google.com/privacy</td></tr></tbody></table></div>
+        <p>The App currently shows no third-party advertising.</p>
+        <h2 id="how-we-share-information">5. How we share information</h2>
+        <p>We do not sell personal information. We share information only with the service providers above, when required by law, or as part of a business transfer.</p>
+        <h2 id="legal-bases">6. Legal bases (EEA/UK)</h2>
+        <p>Legitimate interests (running, securing and improving the App), consent where required, and legal obligations.</p>
+        <h2 id="data-retention-and-deletion">7. Data retention and deletion</h2>
+        <p>Data stored on your device is removed when you delete it in the App, clear the App's storage or uninstall it. Analytics and crash data are kept by Google for limited periods set by its services. To ask for deletion, email us with your device details.</p>
+        <h2 id="your-rights">8. Your rights</h2>
+        <p>Depending on where you live (for example under GDPR, CCPA/CPRA, LGPD or PIPEDA) you may ask to access, correct, delete, export or restrict your data, object to processing, withdraw consent, or complain to a data protection authority. Contact us at the address below.</p>
+        <h2 id="childrens-privacy">9. Children's privacy</h2>
+        <p>The App is not directed to children under 13, and we do not knowingly collect their personal information. If you believe a child has sent us information, contact us and we will delete it.</p>
+        <h2 id="international-transfers-and-security">10. International transfers and security</h2>
+        <p>Data may be processed in other countries, including the United States, with safeguards where required. Data sent over the network is encrypted with HTTPS/TLS. No method is completely secure.</p>
+        <h2 id="changes-to-this-policy">11. Changes to this Policy</h2>
+        <p>We may update this Policy. Material changes are posted with a new date.</p>
+        <h2 id="contact-us">12. Contact us</h2>
+        <p>Tranquil Mind Technology JSC No. 3, Alley 98, Vu Trong Phung Street, Thanh Xuan Ward, Hanoi City, Vietnam Email: <strong>contact@tranquilmind.co</strong></p>
+        <p>© 2027 Tranquil Mind Technology JSC (@Tranquil Mind Technology JSC). All rights reserved.</p>
+    </article>
+</main>
+
+</body>
+</html>
